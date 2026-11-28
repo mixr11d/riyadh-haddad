@@ -30,6 +30,11 @@ document.addEventListener('click', function(e) {
     if (!a) return;
     
     var href = a.href || '';
+
+    // استثناء رابط ورقم المطور (الرعد التقني) من التتبع نهائياً
+    if (a.classList.contains('dev-link') || href.includes('966578539687') || href.includes('0578539687')) {
+        return;
+    }
     
     // رصد نقرة الاتصال الهاتفي
     if (href.startsWith('tel:')) {
