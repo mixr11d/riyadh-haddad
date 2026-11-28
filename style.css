@@ -236,14 +236,18 @@ a {
     }
     .nav-links {
         flex-direction: row;
-        gap: 8px;
+        gap: 6px;
+    }
+    .nav-links li {
+        width: auto;
     }
     .nav-links a, .dropbtn {
         font-size: 0.9rem;
         background: transparent;
         color: #e2e8f0;
-        padding: 6px 14px;
+        padding: 6px 12px;
         border-radius: 20px;
+        white-space: nowrap;
     }
     .nav-links a:hover, .nav-links a.active {
         background-color: var(--gold-color);
@@ -253,7 +257,7 @@ a {
         position: absolute;
         right: 0;
         background: var(--white);
-        min-width: 160px;
+        min-width: 210px;
         box-shadow: var(--shadow);
         border-top: 3px solid var(--gold-color);
         border-radius: 4px;
