@@ -6,107 +6,144 @@
     <title>اتصل بنا | حدادة الرياض للمظلات والسواتر والبرجولات</title>
     <meta name="description" content="تواصل معنا الآن لأخذ قياسات ومعاينة مجانية لمشروعك بالرياض. هاتف وواتساب 0536491079 لتركيب مظلات السيارات وسواتر الفلل والبرجولات والجلسات الشتوية وملاحق الساندوتش بانل.">
     <meta name="keywords" content="اتصل بنا حدادة الرياض, رقم حداد بالرياض, ارقام مظلات وسواتر الرياض, رقم برجولات وجلسات شتوية الرياض, رقم ساندوتش بانل">
-    
-    <!-- تحسين LCP: تحميل مسبق لصورة الخلفية للبانر الرئيسي لزيادة سرعة الفتح -->
-    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://riyadh-haddad.pages.dev/contact.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_SA">
+    <meta property="og:url" content="https://riyadh-haddad.pages.dev/contact.html">
+    <meta property="og:title" content="اتصل بنا | حدادة الرياض للمظلات والسواتر والبرجولات">
+    <meta property="og:description" content="تواصل معنا لأخذ قياسات ومعاينة مجانية لمشروعك بالرياض. هاتف وواتساب: 0536491079.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+
+    <!-- تحسين LCP -->
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" fetchpriority="high">
 
     <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- تحميل غير مانع لعرض الأيقونات لتسريع ظهور الصفحة (Non-blocking FontAwesome) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"></noscript>
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
-    
-    <!-- استدعاء ملف التنسيق الموحد الفاخر -->
+
     <link rel="stylesheet" href="style.css">
 
-    <!-- تنسيقات مخصصة لبروز نصوص البانر وتلوين زر الاتصال -->
     <style>
+        @font-face {
+            font-family: 'Cairo-Fallback';
+            src: local('Tahoma'), local('Arial');
+            size-adjust: 100%;
+            ascent-override: 98%;
+            descent-override: 26%;
+            line-gap-override: 0%;
+        }
         .hero-content h1 {
-            text-shadow: 0 4px 12px rgba(0, 0, 0, 0.95);
-            font-size: 1.95rem;
+            text-shadow: 0 4px 12px rgba(0, 0, 0, 0.9);
+            font-size: clamp(1.55rem, 5vw, 2.7rem);
             font-weight: 900;
-            letter-spacing: -0.5px;
             color: #ffffff !important;
+            margin-bottom: 12px;
         }
         .hero-content p {
-            text-shadow: 0 3px 8px rgba(0, 0, 0, 0.95);
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
             color: #f8fafc !important;
-            font-weight: 700;
-            font-size: 1rem;
-            margin-bottom: 25px;
+            font-weight: 600;
+            font-size: 0.98rem;
+            margin-bottom: 20px;
         }
-        .badge {
-            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
-            font-weight: 800;
-        }
-        
         .btn-luxury-phone {
             background-color: var(--call-red) !important;
             color: #ffffff !important;
-            border: 3px solid #ffffff !important;
-            font-weight: 900 !important;
-            font-size: 1.15rem !important;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8) !important;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9) !important;
+            border: 2px solid rgba(255, 255, 255, 0.9) !important;
+            font-weight: 800 !important;
+            font-size: 1.05rem !important;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55) !important;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 10px;
-            padding: 16px 35px;
+            gap: 8px;
+            padding: 14px 28px;
             border-radius: 30px;
-            transition: var(--transition-speed) ease;
+            width: 100%;
+            max-width: 320px;
             text-decoration: none;
-            direction: ltr;
         }
-        .btn-luxury-phone:hover {
-            transform: scale(1.04);
-            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.95) !important;
+        .mobile-header-call {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: #d4af37;
+            color: #0f172a;
+            font-weight: 800;
+            font-size: 0.85rem;
+            padding: 6px 12px;
+            border-radius: 999px;
+            text-decoration: none;
+            white-space: nowrap;
         }
-
         @media (min-width: 769px) {
-            .hero-content h1 { font-size: 2.8rem; }
-            .hero-content p { font-size: 1.15rem; }
+            .hero-content p { font-size: 1.12rem; }
+            .btn-luxury-phone { width: auto; max-width: none; }
+            .mobile-header-call { display: none; }
         }
     </style>
 
-    <!-- [ملاحظة]: تتبع تحويلات إعلانات جوجل يتم تحميله ديناميكياً وعبر النقرات من ملف script.js الموحد -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://riyadh-haddad.pages.dev/" },
+        { "@type": "ListItem", "position": 2, "name": "تواصل معنا", "item": "https://riyadh-haddad.pages.dev/contact.html" }
+      ]
+    }
+    </script>
 </head>
 <body>
 
     <!-- 1. شريط الخصم والتنبيه العلوي -->
     <div class="promo-strip">
         <div class="container">
-            <span><i class="fa-solid fa-gift"></i> خصم خاص 15% للمتصلين الجدد بالرياض - اتصل بنا اليوم!</span>
+            <a href="tel:0536491079" style="color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
+                <i class="fa-solid fa-gift" aria-hidden="true"></i>
+                <span>خصم خاص 15% للمتصلين الجدد بالرياض - اتصل: <strong dir="ltr">0536491079</strong></span>
+            </a>
         </div>
     </div>
 
-    <!-- 2. الهيدر الموحد الفاخر المتوافق مع الجوال -->
+    <!-- 2. الهيدر الموحد -->
     <header class="main-navigation">
         <div class="container nav-container">
             <div class="logo">
                 <a href="index.html">مقاول <span class="logo-gold">حداد الرياض</span></a>
             </div>
-            
-            <button class="mobile-toggle" id="menuToggle" aria-label="قائمة التنقل">
-                <i class="fa-solid fa-bars"></i>
-            </button>
 
-            <nav class="nav-menu" id="navMenu">
+            <div style="display: flex; align-items: center; gap: 8px;">
+                <a href="tel:0536491079" class="mobile-header-call" aria-label="اتصال سريع 0536491079">
+                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                    <span>اتصل</span>
+                </a>
+                <button type="button" class="mobile-toggle" id="menuToggle" aria-label="قائمة التنقل" aria-expanded="false">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <nav class="nav-menu" id="navMenu" aria-label="القائمة الرئيسية">
                 <ul class="nav-links">
                     <li><a href="index.html" class="nav-item">الصفحة الرئيسية</a></li>
                     <li><a href="about.html" class="nav-item">من نحن</a></li>
-                    
+
                     <li class="dropdown">
-                        <button class="dropbtn nav-item">مظلات وسواتر <i class="fa-solid fa-chevron-down"></i></button>
+                        <button type="button" class="dropbtn nav-item">مظلات وسواتر <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
                         <div class="dropdown-content">
                             <a href="mazallat.html">مظلات السيارات والحدائق</a>
                             <a href="sawater.html">سواتر الأسوار والفلل</a>
                         </div>
                     </li>
-                    
+
                     <li><a href="pergolas.html" class="nav-item">برجولات وجلسات</a></li>
                     <li><a href="sandwich-panel.html" class="nav-item">ساندوتش بانل</a></li>
                     <li><a href="contact.html" class="nav-item active">تواصل معنا</a></li>
@@ -118,14 +155,15 @@
     <main id="main-content">
 
         <!-- 3. بانر الصفحة الداخلي -->
-        <section class="hero" style="background-image: linear-gradient(rgba(7, 10, 19, 0.94), rgba(7, 10, 19, 0.96)), url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80');">
+        <section class="hero" style="background-image: linear-gradient(rgba(7, 10, 19, 0.90), rgba(7, 10, 19, 0.94)), url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80');">
             <div class="hero-overlay"></div>
             <div class="container hero-content">
                 <span class="badge">خدمة سريعة واستجابة فورية بالرياض</span>
                 <h1>تواصل معنا الآن</h1>
                 <p>يسعدنا خدمتك والرد على استفسارك ومعاينة موقعك مجاناً على مدار الساعة بجميع أحياء العاصمة</p>
                 <div class="hero-actions">
-                    <a href="tel:0536491079" class="btn-luxury-phone"><i class="fa-solid fa-phone"></i> اتصل بنا الآن: 0536491079</a>
+                    <a href="tel:0536491079" class="btn-luxury-phone"><i class="fa-solid fa-phone" aria-hidden="true"></i> اتصل بنا الآن: <span dir="ltr">0536491079</span></a>
+                    <a href="https://wa.me/966536491079?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AD%D8%AF%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9%20%D9%88%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> مراسلة واتساب</a>
                 </div>
             </div>
         </section>
@@ -134,47 +172,47 @@
         <section class="section-padding bg-light">
             <div class="container">
                 <div class="grid grid-2">
-                    
+
                     <!-- العمود الأول: كروت الاتصال المباشر -->
                     <div class="why-us-box">
-                        <h2 style="color: var(--main-color); font-weight: 900; margin-bottom: 20px;">قنوات اتصال مباشرة وسريعة</h2>
-                        <p class="desc-text" style="text-align: right; text-align-last: right; margin-bottom: 30px;">تواصل معنا هاتفياً أو عبر الواتساب لإرسال فني متخصص لرفع قياسات الموقع وتحديد التكلفة الإجمالية بدقة لضمان أفضل خدمة:</p>
-                        
-                        <div class="features-list" style="gap: 15px; margin-top: 10px;">
+                        <h2 style="color: var(--main-color); font-weight: 900; margin-bottom: 16px;">قنوات اتصال مباشرة وسريعة</h2>
+                        <p class="desc-text" style="margin-bottom: 24px;">تواصل معنا هاتفياً أو عبر الواتساب لإرسال فني متخصص لرفع قياسات الموقع وتحديد التكلفة الإجمالية بدقة لضمان أفضل خدمة:</p>
+
+                        <ul class="features-list" style="gap: 14px; margin-top: 10px;">
                             <li style="padding: 15px; font-size: 0.95rem; display: flex; flex-direction: column; align-items: flex-start; gap: 5px;">
-                                <span style="color: var(--main-color); font-weight: 800;"><i class="fa-solid fa-phone" style="color: var(--gold-color);"></i> الاتصال الهاتفي المباشر:</span>
-                                <a href="tel:0536491079" style="color: var(--gold-color); font-weight: 900; font-size: 1.15rem; direction: ltr; display: inline-block;">0536491079</a>
+                                <span style="color: var(--main-color); font-weight: 800;"><i class="fa-solid fa-phone" style="color: #8c6b00;" aria-hidden="true"></i> الاتصال الهاتفي المباشر:</span>
+                                <a href="tel:0536491079" style="color: #7c5c00; font-weight: 900; font-size: 1.2rem; direction: ltr; display: inline-block;">0536491079</a>
                             </li>
                             <li style="padding: 15px; font-size: 0.95rem; display: flex; flex-direction: column; align-items: flex-start; gap: 5px;">
-                                <span style="color: var(--main-color); font-weight: 800;"><i class="fa-brands fa-whatsapp" style="color: var(--whatsapp-green);"></i> محادثة فورية عبر الواتساب:</span>
-                                <a href="https://wa.me/966536491079" target="_blank" style="color: var(--whatsapp-green); font-weight: 800; font-size: 1rem;">اضغط هنا لبدء دردشة فورية مباشرة</a>
+                                <span style="color: var(--main-color); font-weight: 800;"><i class="fa-brands fa-whatsapp" style="color: var(--whatsapp-green);" aria-hidden="true"></i> محادثة فورية عبر الواتساب:</span>
+                                <a href="https://wa.me/966536491079?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AD%D8%AF%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener noreferrer" style="color: var(--whatsapp-green); font-weight: 800; font-size: 1rem;">اضغط هنا لبدء دردشة فورية مباشرة</a>
                             </li>
                             <li style="padding: 15px; font-size: 0.95rem; display: flex; flex-direction: column; align-items: flex-start; gap: 5px;">
-                                <span style="color: var(--main-color); font-weight: 800;"><i class="fa-solid fa-location-dot" style="color: var(--gold-color);"></i> مناطق التغطية والخدمة:</span>
+                                <span style="color: var(--main-color); font-weight: 800;"><i class="fa-solid fa-location-dot" style="color: #8c6b00;" aria-hidden="true"></i> مناطق التغطية والخدمة:</span>
                                 <span style="color: var(--text-dark); font-weight: 700;">مدينة الرياض وكافة ضواحيها، المملكة العربية السعودية</span>
                             </li>
-                        </div>
+                        </ul>
                     </div>
-                    
+
                     <!-- العمود الثاني: نموذج الطلب التفاعلي -->
                     <div class="why-us-box" style="border: 2px solid var(--gold-color); background-color: var(--white);">
                         <h3 style="color: var(--main-color); font-weight: 900; margin-bottom: 10px; font-size: 1.3rem; text-align: center;">طلب تسعيرة ومعاينة مجانية</h3>
-                        <p class="desc-text" style="font-size: 0.85rem; margin-bottom: 20px; text-align: center;">قم بتعبئة بياناتك وسيقوم مسؤول المبيعات بالتواصل المباشر معك:</p>
-                        
-                        <form id="contactForm" style="display: flex; flex-direction: column; gap: 15px;">
+                        <p class="desc-text" style="font-size: 0.88rem; margin-bottom: 18px; text-align: center;">قم بتعبئة بياناتك وسيقوم مسؤول المبيعات بالتواصل المباشر معك:</p>
+
+                        <form id="contactForm" style="display: flex; flex-direction: column; gap: 14px;">
                             <div>
                                 <label for="name" style="font-weight: 800; font-size: 0.9rem; color: var(--main-color); display: block; margin-bottom: 5px;">الاسم الكريم:</label>
-                                <input type="text" id="name" required placeholder="اكتب اسمك بالكامل" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 8px; font-family: var(--font-main); font-size: 0.9rem;">
+                                <input type="text" id="name" required placeholder="اكتب اسمك بالكامل" autocomplete="name" style="width: 100%; padding: 12px; border: 1.5px solid var(--border-color); border-radius: 8px; font-family: var(--font-main); font-size: 16px;">
                             </div>
-                            
+
                             <div>
                                 <label for="phone" style="font-weight: 800; font-size: 0.9rem; color: var(--main-color); display: block; margin-bottom: 5px;">رقم الجوال:</label>
-                                <input type="tel" id="phone" required placeholder="05xxxxxxxx" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 8px; font-family: var(--font-main); font-size: 0.9rem; text-align: right; direction: ltr;">
+                                <input type="tel" id="phone" required placeholder="05xxxxxxxx" autocomplete="tel" style="width: 100%; padding: 12px; border: 1.5px solid var(--border-color); border-radius: 8px; font-family: var(--font-main); font-size: 16px; text-align: right; direction: ltr;">
                             </div>
-                            
+
                             <div>
                                 <label for="service" style="font-weight: 800; font-size: 0.9rem; color: var(--main-color); display: block; margin-bottom: 5px;">الخدمة المطلوبة:</label>
-                                <select id="service" required style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 8px; font-family: var(--font-main); font-size: 0.9rem; background-color: var(--white);">
+                                <select id="service" required style="width: 100%; padding: 12px; border: 1.5px solid var(--border-color); border-radius: 8px; font-family: var(--font-main); font-size: 16px; background-color: var(--white);">
                                     <option value="">-- اختر نوع الخدمة --</option>
                                     <option value="تركيب برجولات وجلسات خارجية وشتوية وسطح">تركيب برجولات وجلسات خارجية وشتوية وسطح</option>
                                     <option value="تركيب مظلات سيارات وحدائق">تركيب مظلات سيارات وحدائق</option>
@@ -183,17 +221,17 @@
                                     <option value="أعمال حدادة منوعة وأخرى">أعمال حدادة منوعة وأخرى</option>
                                 </select>
                             </div>
-                            
+
                             <div>
                                 <label for="message" style="font-weight: 800; font-size: 0.9rem; color: var(--main-color); display: block; margin-bottom: 5px;">تفاصيل وملاحظات إضافية (اختياري):</label>
-                                <textarea id="message" rows="3" placeholder="اكتب المقاسات التقريبية أو أي تفاصيل إضافية هنا..." style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 8px; font-family: var(--font-main); font-size: 0.9rem; resize: none;"></textarea>
+                                <textarea id="message" rows="3" placeholder="اكتب المقاسات التقريبية أو أي تفاصيل إضافية هنا..." style="width: 100%; padding: 12px; border: 1.5px solid var(--border-color); border-radius: 8px; font-family: var(--font-main); font-size: 16px; resize: vertical;"></textarea>
                             </div>
-                            
-                            <button type="submit" class="btn btn-gold btn-lg" style="width: 100%; font-size: 1rem;"><i class="fa-solid fa-paper-plane"></i> إرسال الطلب عبر الواتساب</button>
+
+                            <button type="submit" class="btn btn-gold btn-lg" style="width: 100%; max-width: none; font-size: 1.05rem;"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> إرسال الطلب عبر الواتساب</button>
                         </form>
-                        
-                        <div id="formSuccess" style="display: none; margin-top: 15px; padding: 12px; background-color: rgba(34, 197, 94, 0.1); border: 1px solid var(--whatsapp-green); color: var(--whatsapp-green); border-radius: 8px; font-weight: 800; font-size: 0.85rem; text-align: center;">
-                            <i class="fa-solid fa-circle-check"></i> تم تجهيز طلبك! جاري تحويلك للواتساب للتأكيد الفوري...
+
+                        <div id="formSuccess" style="display: none; margin-top: 15px; padding: 12px; background-color: rgba(21, 128, 61, 0.1); border: 1px solid var(--whatsapp-green); color: var(--whatsapp-green); border-radius: 8px; font-weight: 800; font-size: 0.9rem; text-align: center;" role="status">
+                            <i class="fa-solid fa-circle-check" aria-hidden="true"></i> تم تجهيز طلبك! جاري فتح الواتساب للتأكيد الفوري...
                         </div>
                     </div>
 
@@ -202,10 +240,10 @@
         </section>
 
         <!-- 5. خريطة تفاعلية -->
-        <section class="map-section" style="padding-bottom: 60px; background-color: var(--bg-light);">
+        <section class="map-section" style="padding-bottom: 50px; background-color: var(--bg-light);">
             <div class="container">
                 <div style="width: 100%; height: 320px; border-radius: 12px; overflow: hidden; border: 2px solid var(--border-color); box-shadow: var(--shadow);">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d230482.59392261587!2d46.72185!3d24.71355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f03890d48939b%3A0xf2efbeba6e540d58!2z2KfZhNix2YrYp9i2INin2YTZgdmE2YPYqSDYp9mE2LPYudmI2K_Zitip!5e0!3m2!1sar!2ssa!4v1718420000000!5m2!1sar!2ssa" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    <iframe title="خريطة مدينة الرياض - مقاول حداد الرياض" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d230482.59392261587!2d46.72185!3d24.71355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f03890d48939b%3A0xf2efbeba6e540d58!2z2KfZhNix2YrYp9i2INin2YTZgdmE2YPYqSDYp9mE2LPYudmI2K_Zitip!5e0!3m2!1sar!2ssa!4v1718420000000!5m2!1sar!2ssa" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
                 </div>
             </div>
         </section>
@@ -225,29 +263,30 @@
                 <div class="footer-col">
                     <h3>روابط سريعة</h3>
                     <ul class="footer-links">
-                        <li><a href="index.html"><i class="fa-solid fa-chevron-left"></i> الصفحة الرئيسية</a></li>
-                        <li><a href="about.html"><i class="fa-solid fa-chevron-left"></i> من نحن</a></li>
-                        <li><a href="mazallat.html"><i class="fa-solid fa-chevron-left"></i> مظلات السيارات والحدائق</a></li>
-                        <li><a href="sawater.html"><i class="fa-solid fa-chevron-left"></i> سواتر الأسوار والفلل</a></li>
-                        <li><a href="pergolas.html"><i class="fa-solid fa-chevron-left"></i> برجولات وجلسات شتوية</a></li>
-                        <li><a href="sandwich-panel.html"><i class="fa-solid fa-chevron-left"></i> ساندوتش بانل معزول</a></li>
-                        <li><a href="contact.html"><i class="fa-solid fa-chevron-left"></i> تواصل معنا</a></li>
+                        <li><a href="index.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> الصفحة الرئيسية</a></li>
+                        <li><a href="about.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> من نحن</a></li>
+                        <li><a href="mazallat.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> مظلات السيارات والحدائق</a></li>
+                        <li><a href="sawater.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> سواتر الأسوار والفلل</a></li>
+                        <li><a href="pergolas.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> برجولات وجلسات شتوية</a></li>
+                        <li><a href="sandwich-panel.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> ساندوتش بانل معزول</a></li>
+                        <li><a href="contact.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> تواصل معنا</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
                     <h3>روابط الدعم والسياسات</h3>
                     <ul class="footer-links">
-                        <li><a href="faq.html"><i class="fa-solid fa-chevron-left"></i> الأسئلة الشائعة</a></li>
-                        <li><a href="privacy.html"><i class="fa-solid fa-chevron-left"></i> سياسة الخصوصية</a></li>
+                        <li><a href="faq.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> الأسئلة الشائعة</a></li>
+                        <li><a href="privacy.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> سياسة الخصوصية</a></li>
+                        <li><a href="tel:0536491079" dir="ltr"><i class="fa-solid fa-phone" aria-hidden="true"></i> 0536491079</a></li>
                     </ul>
                 </div>
             </div>
-            
+
             <div class="footer-bottom">
                 <p>جميع الحقوق محفوظة © 2026 مقاول حداد الرياض.</p>
-                <p>تطوير: 
-                    <a href="https://wa.me/966578539687?text=مرحباً%20الرعد%20التقني%20أود%20الاستفسار%20عن%20خدماتكم" target="_blank" rel="noopener noreferrer" class="dev-link">
-                        الرعد التقني <i class="fab fa-whatsapp"></i>
+                <p>تطوير:
+                    <a href="https://wa.me/966550955223?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener noreferrer" class="dev-link" data-no-track="true">
+                        الرعد التقني <i class="fab fa-whatsapp" aria-hidden="true"></i>
                     </a>
                 </p>
             </div>
@@ -256,43 +295,58 @@
 
     <!-- 7. الأزرار الثابتة -->
     <div class="fixed-widgets">
-        <a href="https://wa.me/966536491079" target="_blank" class="widget-btn widget-wa pulse" aria-label="راسلنا على واتساب"><i class="fa-brands fa-whatsapp"></i></a>
-        <a href="tel:0536491079" class="widget-btn widget-phone pulse" aria-label="اتصل بنا الآن"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://wa.me/966536491079?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AD%D8%AF%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener noreferrer" class="widget-btn widget-wa pulse" aria-label="راسلنا على واتساب"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+        <a href="tel:0536491079" class="widget-btn widget-phone pulse" aria-label="اتصل بنا الآن"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
     </div>
 
     <!-- 8. زر الصعود للأعلى -->
-    <div class="back-to-top" id="backToTop" title="صعود للأعلى">
-        <i class="fa-solid fa-chevron-up"></i>
-    </div>
+    <button type="button" class="back-to-top" id="backToTop" aria-label="صعود للأعلى" title="صعود للأعلى">
+        <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+    </button>
 
     <!-- استدعاء ملف الحركات والتفاعل -->
     <script src="script.js"></script>
 
-    <!-- برمجة نموذج إرسال الرسالة للواتساب تلقائياً بالبيانات المدخلة -->
+    <!-- برمجة نموذج إرسال الرسالة للواتساب فوراً دون حظر نوافذ الجوال -->
     <script>
-    document.getElementById('contactForm').addEventListener('submit', function(e) {
-        e.preventDefault();
-        
-        var name = document.getElementById('name').value;
-        var phone = document.getElementById('phone').value;
-        var service = document.getElementById('service').value;
-        var message = document.getElementById('message').value || 'لا يوجد ملاحظات إضافية';
-        
-        var waMessage = "*طلب معاينة وتسعيرة مجانية جديدة*\n" +
-                        "-----------------------------\n" +
-                        "*الاسم:* " + name + "\n" +
-                        "*رقم الجوال:* " + phone + "\n" +
-                        "*نوع الخدمة:* " + service + "\n" +
-                        "*الملاحظات:* " + message;
-        
-        var waUrl = "https://wa.me/966536491079?text=" + encodeURIComponent(waMessage);
-        
-        document.getElementById('formSuccess').style.display = 'block';
-        
-        setTimeout(function() {
-            window.open(waUrl, '_blank');
-        }, 1500);
-    });
+    (function () {
+        var contactForm = document.getElementById('contactForm');
+        if (!contactForm) return;
+
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            var name = (document.getElementById('name').value || '').trim();
+            var phone = (document.getElementById('phone').value || '').trim();
+            var service = (document.getElementById('service').value || '').trim();
+            var message = (document.getElementById('message').value || '').trim() || 'لا يوجد ملاحظات إضافية';
+
+            if (!name || phone.replace(/\D/g, '').length < 9 || !service) {
+                return;
+            }
+
+            var waMessage = "*طلب معاينة وتسعيرة مجانية جديدة*\n" +
+                            "-----------------------------\n" +
+                            "*الاسم:* " + name + "\n" +
+                            "*رقم الجوال:* " + phone + "\n" +
+                            "*نوع الخدمة:* " + service + "\n" +
+                            "*الملاحظات:* " + message;
+
+            var waUrl = "https://wa.me/966536491079?text=" + encodeURIComponent(waMessage);
+
+            var successBox = document.getElementById('formSuccess');
+            if (successBox) successBox.style.display = 'block';
+
+            var win = window.open(waUrl, '_blank');
+            if (win) {
+                try { win.opener = null; } catch (err) {}
+            } else {
+                setTimeout(function() {
+                    window.location.href = waUrl;
+                }, 250);
+            }
+        });
+    })();
     </script>
 </body>
 </html>
