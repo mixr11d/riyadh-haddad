@@ -1,25 +1,28 @@
 /* ==========================================================================
-   إعدادات الألوان والهوية البصرية للجوال أولاً
+   هوية الحدادة والفولاذ الفخم (أسود مطفي #141414 + ذهبي نحاسي #c89b3c + سكري #f7f6f2)
    ========================================================================== */
 :root {
-    --main-color: #0f172a;       /* كحلي ملكي داكن */
-    --gold-color: #c5a028;       /* ذهبي فخم دافئ */
-    --gold-hover: #b59020;
-    --bg-light: #f8fafc;         /* خلفية ناصعة ومريحة للقراءة */
+    --main-color: #141414;       /* أسود فحمي مطفي فخم */
+    --surface-dark: #1c1917;     /* فحمي دافئ للخلفيات الداكنة */
+    --gold-color: #c89b3c;       /* ذهبي نحاسي دافئ */
+    --gold-bright: #e2b857;      /* ذهبي نحاسي ساطع للخلفيات الداكنة */
+    --gold-dark: #7a5912;        /* نحاسي داكن للنصوص على الخلفيات الفاتحة (تباين >= 5.9:1) */
+    --gold-hover: #b3862b;
+    --bg-light: #f7f6f2;         /* سكري دافئ مريح للعين */
     --white: #ffffff;
-    --whatsapp-green: #15803d;   /* أخضر واتساب متباين (WCAG AA >= 4.5:1) */
+    --whatsapp-green: #15803d;   /* أخضر واتساب متباين (5.14:1) */
     --whatsapp-hover: #166534;
-    --call-red: #dc2626;         /* أحمر الاتصال لجذب الانتباه */
-    --text-dark: #1e293b;
-    --text-muted: #475569;
-    --border-color: #cbd5e1;
+    --call-red: #c89b3c;         /* توحيد لون الاتصال للذهبي النحاسي بدلاً من الأحمر */
+    --text-dark: #1c1917;
+    --text-muted: #44403c;
+    --border-color: #e2ddd2;
     --transition-speed: 0.25s;
     --font-main: 'Cairo', 'Cairo-Fallback', 'Segoe UI', Tahoma, sans-serif;
-    --shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    --shadow: 0 10px 26px rgba(20, 20, 20, 0.08);
 }
 
 /* ==========================================================================
-   تصفير الإعدادات الافتراضية للجوال وحظر الانزياح الأفقي تماماً
+   تصفير الإعدادات الافتراضية للجوال ومنع التمدد الأفقي
    ========================================================================== */
 * {
     margin: 0;
@@ -68,7 +71,7 @@ input, select, textarea {
 
 /* مسافات الأقسام للجوال */
 .section-padding {
-    padding: 36px 0;
+    padding: 38px 0;
 }
 
 .bg-light {
@@ -79,7 +82,6 @@ input, select, textarea {
     text-align: center;
 }
 
-/* تنظيم الأوصاف والفقرات لتكون مرتبة على شاشة الجوال */
 .desc-text {
     font-size: 0.94rem;
     color: var(--text-muted);
@@ -100,11 +102,11 @@ input, select, textarea {
     .grid-2 { grid-template-columns: repeat(2, 1fr); }
     .grid-3 { grid-template-columns: repeat(3, 1fr); }
     .grid-4 { grid-template-columns: repeat(4, 1fr); }
-    .section-padding { padding: 64px 0; }
+    .section-padding { padding: 66px 0; }
 }
 
 /* ==========================================================================
-   تصميم الهيدر وقائمة الجوال (ثابت وسريع الاستجابة)
+   الشريط الترويجي والهيدر الموحد للجوال
    ========================================================================== */
 .promo-strip {
     background-color: var(--gold-color);
@@ -123,7 +125,7 @@ input, select, textarea {
     z-index: 1000;
     border-bottom: 2px solid var(--gold-color);
     padding: 10px 0;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.14);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
 }
 
 .nav-container {
@@ -143,7 +145,12 @@ input, select, textarea {
 }
 
 .logo-gold {
-    color: #f3c84b;
+    color: var(--gold-bright);
+}
+
+body .main-navigation .mobile-header-call {
+    background-color: var(--gold-color) !important;
+    color: var(--main-color) !important;
 }
 
 /* قائمة الجوال الجانبية */
@@ -155,7 +162,7 @@ input, select, textarea {
     width: min(285px, 84vw);
     height: 100vh;
     background-color: var(--main-color);
-    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.35);
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.45);
     z-index: 1050;
     display: flex;
     flex-direction: column;
@@ -183,7 +190,7 @@ input, select, textarea {
 
 .nav-links a, .dropbtn {
     font-size: 1rem;
-    color: #e2e8f0;
+    color: #f5f5f4;
     font-weight: 700;
     width: 100%;
     background: rgba(255, 255, 255, 0.05);
@@ -198,7 +205,8 @@ input, select, textarea {
     font-family: var(--font-main);
 }
 
-.nav-links a:hover, .nav-links a.active {
+.nav-links a:hover, .nav-links a.active,
+.nav-links .dropbtn.active {
     background-color: var(--gold-color);
     color: var(--main-color);
 }
@@ -210,7 +218,7 @@ input, select, textarea {
 
 .dropdown-content {
     display: none;
-    background: rgba(0, 0, 0, 0.25);
+    background: rgba(0, 0, 0, 0.35);
     border-radius: 8px;
     margin-top: 5px;
     padding: 6px;
@@ -219,7 +227,7 @@ input, select, textarea {
 .dropdown-content a {
     background: none;
     font-size: 0.92rem;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
 }
 
 .dropdown:hover .dropdown-content,
@@ -234,7 +242,7 @@ input, select, textarea {
     width: 40px;
     height: 40px;
     background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(200, 155, 60, 0.45);
     border-radius: 8px;
     color: var(--white);
     font-size: 1.25rem;
@@ -266,13 +274,14 @@ input, select, textarea {
     .nav-links a, .dropbtn {
         font-size: 0.9rem;
         background: transparent;
-        color: #e2e8f0;
+        color: #f5f5f4;
         padding: 7px 13px;
         border-radius: 20px;
         white-space: nowrap;
         gap: 6px;
     }
-    .nav-links a:hover, .nav-links a.active {
+    .nav-links a:hover, .nav-links a.active,
+    .nav-links .dropbtn.active {
         background-color: var(--gold-color);
         color: var(--main-color);
     }
@@ -302,10 +311,11 @@ input, select, textarea {
 }
 
 /* ==========================================================================
-   تنسيق البانر الرئيسي الموجه للتحويل على الجوال (Above the Fold)
+   البانر الرئيسي (Hero) وتوحيد ألوان أزرار الاتصال (يتجاوز الألوان الداخلية القديمة)
    ========================================================================== */
 .hero {
     position: relative;
+    background-color: var(--main-color);
     background-size: cover;
     background-position: center;
     padding: 28px 0 36px;
@@ -315,12 +325,13 @@ input, select, textarea {
     color: var(--white);
     text-align: center;
     overflow: hidden;
+    border-bottom: 3px solid var(--gold-color);
 }
 
 .hero-overlay {
     position: absolute;
     inset: 0;
-    background: rgba(7, 10, 19, 0.72);
+    background: rgba(20, 20, 20, 0.72);
     z-index: 1;
 }
 
@@ -332,6 +343,31 @@ input, select, textarea {
     margin: 0 auto;
 }
 
+/* توحيد لون صندوق الرقم وأزرار الاتصال عبر كافة الصفحات */
+body .hero .main-contact-box {
+    background: rgba(20, 20, 20, 0.94);
+    border-color: var(--gold-color);
+}
+
+body .hero .glowing-phone-link {
+    color: var(--gold-bright) !important;
+}
+
+body .hero .btn-call-hero,
+body .hero .btn-luxury-phone {
+    background-color: var(--gold-color) !important;
+    color: var(--main-color) !important;
+    border: 2px solid #f7f6f2 !important;
+    text-shadow: none !important;
+    font-weight: 900 !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5) !important;
+}
+
+body .hero .btn-call-hero:hover,
+body .hero .btn-luxury-phone:hover {
+    background-color: var(--gold-bright) !important;
+}
+
 @media (min-width: 769px) {
     .hero {
         padding: 64px 0 56px;
@@ -341,9 +377,9 @@ input, select, textarea {
 
 .badge {
     display: inline-block;
-    background-color: var(--main-color) !important;
+    background-color: rgba(20, 20, 20, 0.92) !important;
     border: 1px solid var(--gold-color) !important;
-    color: #f3c84b !important;
+    color: var(--gold-bright) !important;
     padding: 5px 14px;
     border-radius: 20px;
     font-size: 0.8rem;
@@ -352,14 +388,14 @@ input, select, textarea {
 }
 
 /* ==========================================================================
-   تنسيق العروض والخصائص والشبكات
+   الصناديق والمميزات والنموذج السريع
    ========================================================================== */
 .why-us-box {
     background: var(--white);
     padding: 24px 18px;
     border-radius: 12px;
     box-shadow: var(--shadow);
-    border: 1px solid #e2e8f0;
+    border: 1px solid var(--border-color);
 }
 
 .features-list {
@@ -381,8 +417,22 @@ input, select, textarea {
     font-weight: 600;
 }
 
+body .quick-quote-wrap {
+    border-color: var(--border-color);
+    border-top-color: var(--gold-color);
+}
+
+body .quick-quote-wrap input:focus,
+body .quick-quote-wrap select:focus,
+body .quick-quote-wrap textarea:focus,
+body .mini-wa-form input:focus,
+body .mini-wa-form select:focus {
+    border-color: var(--gold-color);
+    outline: none;
+}
+
 /* ==========================================================================
-   تنسيق الأزرار العامة بالموقع مع تباين WCAG AA
+   الأزرار العامة مع تباين WCAG AA (>= 4.5:1)
    ========================================================================== */
 .hero-actions {
     display: flex;
@@ -412,7 +462,7 @@ input, select, textarea {
     border: none;
     cursor: pointer;
     text-decoration: none;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.18);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.16);
     width: 100%;
     max-width: 320px;
 }
@@ -425,7 +475,7 @@ input, select, textarea {
 }
 
 .btn-gold {
-    background-color: #d4af37 !important;
+    background-color: var(--gold-color) !important;
     color: var(--main-color) !important;
 }
 
@@ -450,14 +500,14 @@ input, select, textarea {
 }
 
 /* ==========================================================================
-   تنسيق كروت الخدمات وعناصر الصفحة
+   كروت الخدمات والأقسام
    ========================================================================== */
 .section-title {
     margin-bottom: 26px;
 }
 
 .section-subtitle {
-    color: #7c5c00;
+    color: var(--gold-dark);
     font-weight: 800;
     font-size: 0.85rem;
     display: block;
@@ -471,7 +521,7 @@ input, select, textarea {
 }
 
 .section-title .line {
-    width: 50px;
+    width: 54px;
     height: 3px;
     background-color: var(--gold-color);
     margin: 10px auto 0;
@@ -484,7 +534,8 @@ input, select, textarea {
     border-radius: 12px;
     text-align: center;
     box-shadow: var(--shadow);
-    border: 1px solid #e2e8f0;
+    border: 1px solid var(--border-color);
+    border-bottom: 3px solid var(--gold-color);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -493,7 +544,7 @@ input, select, textarea {
 
 .ser-card i {
     font-size: 2rem;
-    color: #a67c00;
+    color: var(--gold-dark);
     margin-bottom: 10px;
     display: block;
 }
@@ -511,7 +562,7 @@ input, select, textarea {
 
 .card-link {
     font-weight: 800;
-    color: #7c5c00;
+    color: var(--gold-dark);
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -526,11 +577,11 @@ input, select, textarea {
 }
 
 /* ==========================================================================
-   الفوتر الفخم والموحد
+   الفوتر الفخم (أسود مطفي + ذهبي نحاسي)
    ========================================================================== */
 .footer-main {
-    background-color: #0b0f19;
-    color: #cbd5e1;
+    background-color: #0d0d0d;
+    color: #d6d3d1;
     padding: 40px 0 0;
     border-top: 4px solid var(--gold-color);
 }
@@ -565,7 +616,7 @@ input, select, textarea {
 }
 
 .footer-desc {
-    color: #cbd5e1;
+    color: #d6d3d1;
     font-size: 0.88rem;
     line-height: 1.7;
 }
@@ -581,7 +632,7 @@ input, select, textarea {
 }
 
 .footer-links a {
-    color: #cbd5e1;
+    color: #e7e5e4;
     font-size: 0.88rem;
     display: inline-flex;
     align-items: center;
@@ -592,18 +643,18 @@ input, select, textarea {
 
 .footer-links a i {
     font-size: 0.7rem;
-    color: #f3c84b;
+    color: var(--gold-bright);
 }
 
 .footer-links a:hover {
-    color: #f3c84b;
+    color: var(--gold-bright);
 }
 
 /* شريط الحقوق السفلي محمي من تداخل الأزرار العائمة */
 .footer-bottom {
     margin-top: 32px;
     padding: 18px 64px;
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -611,7 +662,7 @@ input, select, textarea {
     text-align: center;
     gap: 10px;
     font-size: 0.85rem;
-    color: #cbd5e1;
+    color: #d6d3d1;
 }
 
 @media (min-width: 769px) {
@@ -623,16 +674,16 @@ input, select, textarea {
 }
 
 .dev-link {
-    color: #f3c84b !important;
+    color: var(--gold-bright) !important;
     font-weight: 800;
     display: inline-flex;
     align-items: center;
     gap: 6px;
     padding: 5px 14px;
     border-radius: 20px;
-    background: linear-gradient(110deg, rgba(197, 160, 40, 0.12) 0%, rgba(255, 240, 185, 0.25) 50%, rgba(197, 160, 40, 0.12) 100%);
+    background: linear-gradient(110deg, rgba(200, 155, 60, 0.14) 0%, rgba(255, 240, 190, 0.28) 50%, rgba(200, 155, 60, 0.14) 100%);
     background-size: 200% auto;
-    border: 1px solid rgba(243, 200, 75, 0.35);
+    border: 1px solid rgba(226, 184, 87, 0.45);
     animation: devGlowShift 3.2s linear infinite;
     transition: var(--transition-speed) ease;
 }
@@ -648,7 +699,7 @@ input, select, textarea {
 }
 
 /* ==========================================================================
-   أزرار التحويل والاتصال الثابتة بالجوال (CTA)
+   الأزرار العائمة الثابتة للجوال (نحاسي للاتصال + أخضر متباين للواتساب)
    ========================================================================== */
 .fixed-widgets {
     position: fixed;
@@ -667,19 +718,21 @@ input, select, textarea {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--white) !important;
     font-size: 1.45rem;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
-    border: 2px solid rgba(255, 255, 255, 0.85);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
     position: relative;
 }
 
 .widget-wa {
     background-color: var(--whatsapp-green);
+    color: var(--white) !important;
+    border: 2px solid rgba(255, 255, 255, 0.9);
 }
 
 .widget-phone {
-    background-color: var(--call-red);
+    background-color: var(--gold-color);
+    color: var(--main-color) !important;
+    border: 2px solid var(--main-color);
 }
 
 .pulse::before {
@@ -707,7 +760,7 @@ input, select, textarea {
     width: 44px;
     height: 44px;
     background-color: var(--main-color);
-    color: var(--white);
+    color: var(--gold-bright);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -716,7 +769,7 @@ input, select, textarea {
     cursor: pointer;
     border: 2px solid var(--gold-color);
     font-size: 1rem;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
     transition: opacity var(--transition-speed) ease, transform var(--transition-speed) ease, visibility var(--transition-speed) ease;
     opacity: 0;
     visibility: hidden;
