@@ -6,103 +6,122 @@
     <title>الأسئلة الشائعة | حدادة الرياض للمظلات والسواتر والبرجولات</title>
     <meta name="description" content="إجابات كاملة وتفصيلية على الأسئلة الشائعة حول أسعار ومواصفات تركيب المظلات، السواتر، البرجولات والجلسات الشتوية وجلسات السطح، وألواح الساندوتش بانل بالرياض.">
     <meta name="keywords" content="الاسئلة الشائعة حدادة الرياض, اسعار مظلات السيارات الرياض, اسعار السواتر, اسعار البرجولات والجلسات الشتوية, ضمان الساندوتش بانل">
-    
-    <!-- تحسين LCP: تحميل مسبق لصورة الخلفية للبانر الرئيسي لزيادة سرعة الفتح -->
-    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://riyadh-haddad.pages.dev/faq.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_SA">
+    <meta property="og:url" content="https://riyadh-haddad.pages.dev/faq.html">
+    <meta property="og:title" content="الأسئلة الشائعة | حدادة الرياض للمظلات والسواتر والبرجولات">
+    <meta property="og:description" content="إجابات كاملة وشفافة حول أسعار ومواصفات المظلات والسواتر والبرجولات والساندوتش بانل بالرياض.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+
+    <!-- تحسين LCP -->
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" fetchpriority="high">
 
     <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- تحميل غير مانع لعرض الأيقونات لتسريع ظهور الصفحة (Non-blocking FontAwesome) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"></noscript>
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
-    
-    <!-- استدعاء ملف التنسيق الموحد الفاخر -->
+
     <link rel="stylesheet" href="style.css">
 
-    <!-- تنسيقات تفاعلية مخصصة للأسئلة الشائعة -->
     <style>
+        @font-face {
+            font-family: 'Cairo-Fallback';
+            src: local('Tahoma'), local('Arial');
+            size-adjust: 100%;
+            ascent-override: 98%;
+            descent-override: 26%;
+            line-gap-override: 0%;
+        }
         .hero-content h1 {
-            text-shadow: 0 4px 12px rgba(0, 0, 0, 0.95);
-            font-size: 1.95rem;
+            text-shadow: 0 4px 12px rgba(0, 0, 0, 0.9);
+            font-size: clamp(1.55rem, 5vw, 2.7rem);
             font-weight: 900;
-            letter-spacing: -0.5px;
             color: #ffffff !important;
+            margin-bottom: 12px;
         }
         .hero-content p {
-            text-shadow: 0 3px 8px rgba(0, 0, 0, 0.95);
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
             color: #f8fafc !important;
-            font-weight: 700;
-            font-size: 1rem;
-            margin-bottom: 25px;
+            font-weight: 600;
+            font-size: 0.98rem;
+            margin-bottom: 20px;
         }
-        .badge {
-            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
-            font-weight: 800;
-        }
-        
         .btn-luxury-phone {
             background-color: var(--call-red) !important;
             color: #ffffff !important;
-            border: 3px solid #ffffff !important;
-            font-weight: 900 !important;
-            font-size: 1.15rem !important;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8) !important;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9) !important;
+            border: 2px solid rgba(255, 255, 255, 0.9) !important;
+            font-weight: 800 !important;
+            font-size: 1.05rem !important;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55) !important;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 10px;
-            padding: 16px 35px;
+            gap: 8px;
+            padding: 14px 28px;
             border-radius: 30px;
-            transition: var(--transition-speed) ease;
+            width: 100%;
+            max-width: 320px;
             text-decoration: none;
-            direction: ltr;
         }
-        .btn-luxury-phone:hover {
-            transform: scale(1.04);
-            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.95) !important;
+        .mobile-header-call {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: #d4af37;
+            color: #0f172a;
+            font-weight: 800;
+            font-size: 0.85rem;
+            padding: 6px 12px;
+            border-radius: 999px;
+            text-decoration: none;
+            white-space: nowrap;
         }
-
         .faq-container {
-            max-width: 800px;
+            max-width: 820px;
             margin: 0 auto;
             display: flex;
             flex-direction: column;
-            gap: 15px;
+            gap: 14px;
         }
         .faq-item {
             background-color: var(--white);
             border: 1px solid var(--border-color);
-            border-radius: 8px;
+            border-radius: 10px;
             overflow: hidden;
             box-shadow: var(--shadow);
-            transition: var(--transition-speed) ease;
         }
         .faq-btn {
             width: 100%;
-            padding: 16px 20px;
+            padding: 16px 18px;
             background: none;
             border: none;
             font-family: var(--font-main);
             font-weight: 800;
             color: var(--main-color);
-            font-size: 0.95rem;
+            font-size: 0.98rem;
             text-align: right;
             cursor: pointer;
             display: flex;
             justify-content: space-between;
             align-items: center;
+            gap: 12px;
             transition: var(--transition-speed) ease;
         }
         .faq-btn:hover {
             background-color: var(--bg-light);
         }
         .faq-btn i {
-            color: var(--gold-color);
-            font-size: 0.85rem;
+            color: #8c6b00;
+            font-size: 0.9rem;
+            flex-shrink: 0;
             transition: transform var(--transition-speed) ease;
         }
         .faq-btn.active i {
@@ -116,11 +135,11 @@
             background-color: #fafbfc;
         }
         .faq-content p {
-            padding: 20px;
-            font-size: 0.9rem;
+            padding: 16px 18px;
+            font-size: 0.92rem;
             color: var(--text-muted);
             line-height: 1.8;
-            border-top: 1px solid #f1f5f9;
+            border-top: 1px solid #e2e8f0;
         }
         .hero-actions-container {
             display: flex;
@@ -129,49 +148,115 @@
             align-items: center;
             justify-content: center;
         }
-
         @media (min-width: 769px) {
-            .hero-content h1 { font-size: 2.8rem; }
-            .hero-content p { font-size: 1.15rem; }
+            .hero-content p { font-size: 1.12rem; }
+            .btn-luxury-phone { width: auto; max-width: none; }
+            .mobile-header-call { display: none; }
             .hero-actions-container { flex-direction: row; }
         }
     </style>
 
-    <!-- [ملاحظة]: تتبع تحويلات إعلانات جوجل يتم تحميله ديناميكياً وعبر النقرات من ملف script.js الموحد -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://riyadh-haddad.pages.dev/" },
+        { "@type": "ListItem", "position": 2, "name": "الأسئلة الشائعة", "item": "https://riyadh-haddad.pages.dev/faq.html" }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "كم تكلفة تركيب مظلات السيارات في الرياض؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تختلف التكلفة الكلية بناءً على نوعية التغطية المختارة مثل قماش PVC الكوري أو الألماني ومساحة التظليل وسماكة الهياكل الحديدية، ونوفر زيارة ميدانية مجانية بالرياض لرفع المقاسات وتقديم تسعير دقيق."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما هي السواتر الأكثر فاعلية لحجب الرؤية لأسوار الفلل؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تعتبر سواتر الحديد الشرايح (لوفر) وسواتر الخشب البلاستيكي المعالج (WPC) الخيار الأفضل لحجب الرؤية كلياً بنسبة 100% ومقاومة الرياح بالرياض."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما هي مواصفات وأسعار تركيب البرجولات والجلسات الشتوية وجلسات السطح؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نفصل البرجولات والجلسات الشتوية وجلسات السطح بحديد سابك مع بديل الخشب أو لكسان أو زجاج سيكوريت دبل وأسقف معزولة وإنارة مخفية مع معاينة مجانية بالرياض."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل تقدمون ضماناً موثقاً على المظلات والبرجولات والساندوتش بانل؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، نقدم ضماناً رسمياً معتمداً يمتد من 5 إلى 10 سنوات على كافة أعمال الحدادة والمظلات والسواتر والبرجولات والساندوتش بانل."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كم يستغرق تفصيل وتركيب غرف وملاحق الساندوتش بانل؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تتراوح مدة تشييد ملاحق الأسطح وغرف الساندوتش بانل للمقاسات المتوسطة من 3 إلى 7 أيام عمل بعد أخذ القياسات الدقيقة."
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
 
     <!-- 1. شريط الخصم والتنبيه العلوي -->
     <div class="promo-strip">
         <div class="container">
-            <span><i class="fa-solid fa-gift"></i> خصم خاص 15% للمتصلين الجدد بالرياض - اتصل بنا اليوم!</span>
+            <a href="tel:0536491079" style="color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
+                <i class="fa-solid fa-gift" aria-hidden="true"></i>
+                <span>خصم خاص 15% للمتصلين الجدد بالرياض - اتصل: <strong dir="ltr">0536491079</strong></span>
+            </a>
         </div>
     </div>
 
-    <!-- 2. الهيدر الموحد الفاخر المتوافق مع الجوال -->
+    <!-- 2. الهيدر الموحد -->
     <header class="main-navigation">
         <div class="container nav-container">
             <div class="logo">
                 <a href="index.html">مقاول <span class="logo-gold">حداد الرياض</span></a>
             </div>
-            
-            <button class="mobile-toggle" id="menuToggle" aria-label="قائمة التنقل">
-                <i class="fa-solid fa-bars"></i>
-            </button>
 
-            <nav class="nav-menu" id="navMenu">
+            <div style="display: flex; align-items: center; gap: 8px;">
+                <a href="tel:0536491079" class="mobile-header-call" aria-label="اتصال سريع 0536491079">
+                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                    <span>اتصل</span>
+                </a>
+                <button type="button" class="mobile-toggle" id="menuToggle" aria-label="قائمة التنقل" aria-expanded="false">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <nav class="nav-menu" id="navMenu" aria-label="القائمة الرئيسية">
                 <ul class="nav-links">
                     <li><a href="index.html" class="nav-item">الصفحة الرئيسية</a></li>
                     <li><a href="about.html" class="nav-item">من نحن</a></li>
-                    
+
                     <li class="dropdown">
-                        <button class="dropbtn nav-item">مظلات وسواتر <i class="fa-solid fa-chevron-down"></i></button>
+                        <button type="button" class="dropbtn nav-item">مظلات وسواتر <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
                         <div class="dropdown-content">
                             <a href="mazallat.html">مظلات السيارات والحدائق</a>
                             <a href="sawater.html">سواتر الأسوار والفلل</a>
                         </div>
                     </li>
-                    
+
                     <li><a href="pergolas.html" class="nav-item">برجولات وجلسات</a></li>
                     <li><a href="sandwich-panel.html" class="nav-item">ساندوتش بانل</a></li>
                     <li><a href="contact.html" class="nav-item">تواصل معنا</a></li>
@@ -183,14 +268,15 @@
     <main id="main-content">
 
         <!-- 3. بانر الصفحة الداخلي -->
-        <section class="hero" style="background-image: linear-gradient(rgba(7, 10, 19, 0.94), rgba(7, 10, 19, 0.96)), url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80');">
+        <section class="hero" style="background-image: linear-gradient(rgba(7, 10, 19, 0.90), rgba(7, 10, 19, 0.94)), url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80');">
             <div class="hero-overlay"></div>
             <div class="container hero-content">
                 <span class="badge">إجابات كاملة وتفصيلية تهمك بالرياض</span>
                 <h1>الأسئلة الشائعة والإجابات</h1>
                 <p>إجابات كاملة وشفافة عن كل ما تود معرفته حول الأسعار والضمان وتفاصيل مواد البناء</p>
                 <div class="hero-actions">
-                    <a href="tel:0536491079" class="btn-luxury-phone"><i class="fa-solid fa-phone"></i> اتصل بنا الآن: 0536491079</a>
+                    <a href="tel:0536491079" class="btn-luxury-phone"><i class="fa-solid fa-phone" aria-hidden="true"></i> اتصل بنا الآن: <span dir="ltr">0536491079</span></a>
+                    <a href="https://wa.me/966536491079?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AD%D8%AF%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> استفسر واتساب</a>
                 </div>
             </div>
         </section>
@@ -203,27 +289,27 @@
                     <h2>كل ما تود معرفته عن خدماتنا بالرياض</h2>
                     <div class="line"></div>
                 </div>
-                
+
                 <div class="faq-container">
                     <!-- السؤال 1 -->
                     <div class="faq-item">
-                        <button class="faq-btn">كم تكلفة تركيب مظلات السيارات في الرياض؟ <i class="fa-solid fa-plus"></i></button>
-                        <div class="faq-content">
+                        <button type="button" class="faq-btn active" aria-expanded="true">كم تكلفة تركيب مظلات السيارات في الرياض؟ <i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+                        <div class="faq-content" style="max-height: 400px;">
                             <p>تختلف التكلفة الكلية بناءً على نوعية التغطية المختارة (مثل قماش PVC الكوري ذو الكثافة العالية أو القماش الألماني الأصلي)، ومساحة التظليل الكلية وسماكة الهياكل الحديدية المطلوبة للتثبيت الآمن والمقاوم للرياح. نسعد بتقديم زيارة ميدانية مجانية بالكامل لرفع المقاسات وتقديم كشف سعر دقيق ومناسب لميزانيتكم.</p>
                         </div>
                     </div>
 
                     <!-- السؤال 2 -->
                     <div class="faq-item">
-                        <button class="faq-btn">ما هي السواتر الأكثر فاعلية لحجب الرؤية لأسوار الفلل؟ <i class="fa-solid fa-plus"></i></button>
+                        <button type="button" class="faq-btn" aria-expanded="false">ما هي السواتر الأكثر فاعلية لحجب الرؤية لأسوار الفلل؟ <i class="fa-solid fa-plus" aria-hidden="true"></i></button>
                         <div class="faq-content">
                             <p>تعتبر سواتر الحديد الشرايح (لوفر) وسواتر الخشب البلاستيكي المعالج (WPC) الخيار الأفضل لحجب الرؤية كلياً بنسبة 100%، وتتميز بصلابتها ومتانتها العالية ومقاومتها للرياح القوية مع المحافظة على المظهر الجمالي الفاخر للفلل والمنازل السكنية بالرياض.</p>
                         </div>
                     </div>
 
-                    <!-- السؤال 3 (جديد: البرجولات والجلسات الشتوية وجلسات السطح) -->
+                    <!-- السؤال 3 -->
                     <div class="faq-item">
-                        <button class="faq-btn">ما هي مواصفات وأسعار تركيب البرجولات والجلسات الشتوية وجلسات السطح؟ <i class="fa-solid fa-plus"></i></button>
+                        <button type="button" class="faq-btn" aria-expanded="false">ما هي مواصفات وأسعار تركيب البرجولات والجلسات الشتوية وجلسات السطح؟ <i class="fa-solid fa-plus" aria-hidden="true"></i></button>
                         <div class="faq-content">
                             <p>نفصل البرجولات والجلسات الخارجية والشتوية وجلسات السطح باستخدام حديد سابك الثقيل مع تغطية بديل الخشب (WPC) أو لكسان أو زجاج سيكوريت دبل وأسقف معزولة حرارياً ومائياً، مع تمديدات إنارة مخفية. تختلف الأسعار حسب المساحة ونوع التغطية المختارة، ونوفر معاينة ورفع مقاسات مجانية بالرياض لتحديد السعر النهائي مع خصم 15%.</p>
                         </div>
@@ -231,7 +317,7 @@
 
                     <!-- السؤال 4 -->
                     <div class="faq-item">
-                        <button class="faq-btn">هل تقدمون ضماناً موثقاً على المظلات والبرجولات والساندوتش بانل؟ <i class="fa-solid fa-plus"></i></button>
+                        <button type="button" class="faq-btn" aria-expanded="false">هل تقدمون ضماناً موثقاً على المظلات والبرجولات والساندوتش بانل؟ <i class="fa-solid fa-plus" aria-hidden="true"></i></button>
                         <div class="faq-content">
                             <p>نعم، نلتزم بتقديم ضمان رسمي معتمد يمتد من 5 إلى 10 سنوات على كافة أعمال الحدادة، المظلات، السواتر، البرجولات والجلسات الشتوية، والساندوتش بانل. ويشمل الضمان سلامة الهيكل المعدني واللحامات وضمان عدم صدأ الحديد وتغطية القماش والعوازل من التشقق أو تسريب المياه.</p>
                         </div>
@@ -239,18 +325,18 @@
 
                     <!-- السؤال 5 -->
                     <div class="faq-item">
-                        <button class="faq-btn">كم يستغرق تفصيل وتركيب غرف وملاحق الساندوتش بانل؟ <i class="fa-solid fa-plus"></i></button>
+                        <button type="button" class="faq-btn" aria-expanded="false">كم يستغرق تفصيل وتركيب غرف وملاحق الساندوتش بانل؟ <i class="fa-solid fa-plus" aria-hidden="true"></i></button>
                         <div class="faq-content">
                             <p>تتراوح مدة تشييد وبناء ملاحق الأسطح وغرف الساندوتش بانل للمقاسات المتوسطة من 3 إلى 7 أيام عمل، ويتم ذلك بعد أخذ القياسات الفنية الدقيقة وتجهيز وتفصيل الهياكل الحديدية وتثبيتها بشكل كامل في الموقع لضمان أقصى درجات العزل ومقاومة الرطوبة والتسريبات.</p>
                         </div>
                     </div>
                 </div>
-                
-                <div class="text-center" style="margin-top: 50px;">
-                    <p style="margin-bottom: 20px; font-weight: 800; font-size: 1.1rem; color: var(--main-color);">هل لديك استفسار آخر لم تجد إجابته هنا؟</p>
+
+                <div class="text-center" style="margin-top: 40px;">
+                    <p style="margin-bottom: 18px; font-weight: 800; font-size: 1.1rem; color: var(--main-color);">هل لديك استفسار آخر لم تجد إجابته هنا؟</p>
                     <div class="hero-actions-container">
-                        <a href="tel:0536491079" class="btn btn-gold btn-lg" style="width: 100%; max-width: 340px;"><i class="fa-solid fa-phone"></i> اتصل بنا الآن: 0536491079</a>
-                        <a href="https://wa.me/966536491079" target="_blank" class="btn btn-whatsapp btn-lg" style="width: 100%; max-width: 340px;"><i class="fa-brands fa-whatsapp"></i> تواصل عبر الواتساب</a>
+                        <a href="tel:0536491079" class="btn btn-gold btn-lg" style="width: 100%; max-width: 340px;"><i class="fa-solid fa-phone" aria-hidden="true"></i> اتصل بنا الآن: <span dir="ltr">0536491079</span></a>
+                        <a href="https://wa.me/966536491079?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AD%D8%AF%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg" style="width: 100%; max-width: 340px;"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> تواصل عبر الواتساب</a>
                     </div>
                 </div>
             </div>
@@ -271,29 +357,30 @@
                 <div class="footer-col">
                     <h3>روابط سريعة</h3>
                     <ul class="footer-links">
-                        <li><a href="index.html"><i class="fa-solid fa-chevron-left"></i> الصفحة الرئيسية</a></li>
-                        <li><a href="about.html"><i class="fa-solid fa-chevron-left"></i> من نحن</a></li>
-                        <li><a href="mazallat.html"><i class="fa-solid fa-chevron-left"></i> مظلات السيارات والحدائق</a></li>
-                        <li><a href="sawater.html"><i class="fa-solid fa-chevron-left"></i> سواتر الأسوار والفلل</a></li>
-                        <li><a href="pergolas.html"><i class="fa-solid fa-chevron-left"></i> برجولات وجلسات شتوية</a></li>
-                        <li><a href="sandwich-panel.html"><i class="fa-solid fa-chevron-left"></i> ساندوتش بانل معزول</a></li>
-                        <li><a href="contact.html"><i class="fa-solid fa-chevron-left"></i> تواصل معنا</a></li>
+                        <li><a href="index.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> الصفحة الرئيسية</a></li>
+                        <li><a href="about.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> من نحن</a></li>
+                        <li><a href="mazallat.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> مظلات السيارات والحدائق</a></li>
+                        <li><a href="sawater.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> سواتر الأسوار والفلل</a></li>
+                        <li><a href="pergolas.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> برجولات وجلسات شتوية</a></li>
+                        <li><a href="sandwich-panel.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> ساندوتش بانل معزول</a></li>
+                        <li><a href="contact.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> تواصل معنا</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
                     <h3>روابط الدعم والسياسات</h3>
                     <ul class="footer-links">
-                        <li><a href="faq.html"><i class="fa-solid fa-chevron-left"></i> الأسئلة الشائعة</a></li>
-                        <li><a href="privacy.html"><i class="fa-solid fa-chevron-left"></i> سياسة الخصوصية</a></li>
+                        <li><a href="faq.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> الأسئلة الشائعة</a></li>
+                        <li><a href="privacy.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> سياسة الخصوصية</a></li>
+                        <li><a href="tel:0536491079" dir="ltr"><i class="fa-solid fa-phone" aria-hidden="true"></i> 0536491079</a></li>
                     </ul>
                 </div>
             </div>
-            
+
             <div class="footer-bottom">
                 <p>جميع الحقوق محفوظة © 2026 مقاول حداد الرياض.</p>
-                <p>تطوير: 
-                    <a href="https://wa.me/966578539687?text=مرحباً%20الرعد%20التقني%20أود%20الاستفسار%20عن%20خدماتكم" target="_blank" rel="noopener noreferrer" class="dev-link">
-                        الرعد التقني <i class="fab fa-whatsapp"></i>
+                <p>تطوير:
+                    <a href="https://wa.me/966550955223?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener noreferrer" class="dev-link" data-no-track="true">
+                        الرعد التقني <i class="fab fa-whatsapp" aria-hidden="true"></i>
                     </a>
                 </p>
             </div>
@@ -302,40 +389,45 @@
 
     <!-- 6. الأزرار الثابتة -->
     <div class="fixed-widgets">
-        <a href="https://wa.me/966536491079" target="_blank" class="widget-btn widget-wa pulse" aria-label="راسلنا على واتساب"><i class="fa-brands fa-whatsapp"></i></a>
-        <a href="tel:0536491079" class="widget-btn widget-phone pulse" aria-label="اتصل بنا الآن"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://wa.me/966536491079?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AD%D8%AF%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1" target="_blank" rel="noopener noreferrer" class="widget-btn widget-wa pulse" aria-label="راسلنا على واتساب"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+        <a href="tel:0536491079" class="widget-btn widget-phone pulse" aria-label="اتصل بنا الآن"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
     </div>
 
     <!-- 7. زر الصعود للأعلى -->
-    <div class="back-to-top" id="backToTop" title="صعود للأعلى">
-        <i class="fa-solid fa-chevron-up"></i>
-    </div>
+    <button type="button" class="back-to-top" id="backToTop" aria-label="صعود للأعلى" title="صعود للأعلى">
+        <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+    </button>
 
     <!-- استدعاء ملف الحركات والتفاعل -->
     <script src="script.js"></script>
 
     <!-- برمجة الفتح والإغلاق التفاعلي للأسئلة -->
     <script>
-        const faqBtns = document.querySelectorAll('.faq-btn');
-        faqBtns.forEach(btn => {
-            btn.addEventListener('click', function() {
-                faqBtns.forEach(otherBtn => {
-                    if (otherBtn !== btn && otherBtn.classList.contains('active')) {
+        (function () {
+            const faqBtns = document.querySelectorAll('.faq-btn');
+            faqBtns.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    const isCurrentlyActive = this.classList.contains('active');
+
+                    faqBtns.forEach(function (otherBtn) {
                         otherBtn.classList.remove('active');
-                        otherBtn.nextElementSibling.style.maxHeight = null;
+                        otherBtn.setAttribute('aria-expanded', 'false');
+                        if (otherBtn.nextElementSibling) {
+                            otherBtn.nextElementSibling.style.maxHeight = null;
+                        }
+                    });
+
+                    if (!isCurrentlyActive) {
+                        this.classList.add('active');
+                        this.setAttribute('aria-expanded', 'true');
+                        const content = this.nextElementSibling;
+                        if (content) {
+                            content.style.maxHeight = content.scrollHeight + 'px';
+                        }
                     }
                 });
-
-                this.classList.toggle('active');
-                const content = this.nextElementSibling;
-                
-                if (content.style.maxHeight) {
-                    content.style.maxHeight = null;
-                } else {
-                    content.style.maxHeight = content.scrollHeight + "px";
-                }
             });
-        });
+        })();
     </script>
 </body>
 </html>
