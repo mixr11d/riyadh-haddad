@@ -6,118 +6,222 @@
     <title>حدادة الرياض للمظلات والسواتر والبرجولات والساندوتش بانل | 0536491079</title>
     <meta name="description" content="مقاول حدادة معتمد بالرياض لتركيب مظلات السيارات والحدائق، سواتر الفلل الجدارية، البرجولات والجلسات الشتوية وجلسات السطح، وغرف الساندوتش بانل المعزولة. تنفيذ احترافي بأفضل الأسعار وضمان حقيقي.">
     <meta name="keywords" content="حدادة الرياض, مظلات الرياض, سواتر الرياض, برجولات الرياض, جلسات شتوية الرياض, جلسات سطح, ساندوتش بانل الرياض, تركيب مظلات سيارات, سواتر حديد">
-    
-    <!-- Open Graph لدعم مواقع التواصل الاجتماعي -->
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://riyadh-haddad.pages.dev/">
+
+    <!-- Open Graph لدعم مواقع التواصل الاجتماعي والواتساب -->
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_SA">
+    <meta property="og:url" content="https://riyadh-haddad.pages.dev/">
     <meta property="og:title" content="حدادة الرياض للمظلات والسواتر والبرجولات والساندوتش بانل">
     <meta property="og:description" content="تنفيذ كافة أعمال المقاولات المعدنية والحدادة الإنشائية والبرجولات والجلسات الشتوية في الرياض بجودة عالية وضمان رسمي.">
     <meta property="og:image" content="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="حدادة الرياض للمظلات والسواتر والبرجولات والساندوتش بانل">
+    <meta name="twitter:description" content="تنفيذ كافة أعمال المقاولات المعدنية والحدادة الإنشائية والبرجولات والجلسات الشتوية في الرياض بجودة عالية وضمان رسمي.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80">
 
     <!-- تحسين LCP: تحميل مسبق لصورة الخلفية للبانر الرئيسي لزيادة سرعة الفتح -->
-    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80">
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80" fetchpriority="high">
 
-    <!-- Fonts & Icons (استدعاء الأيقونات والخطوط المهمة) -->
+    <!-- Fonts & Icons (تحميل غير معطل للعرض لتسريع ظهور الصفحة) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- تحميل غير مانع لعرض الأيقونات لتسريع ظهور الصفحة (Non-blocking FontAwesome) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"></noscript>
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
-    
+
     <!-- استدعاء ملف التنسيق الموحد الفاخر -->
     <link rel="stylesheet" href="style.css">
 
-    <!-- تنسيقات جمالية مخصصة للواجهة لبروز الخطوط وتسهيل الاتصال بالجوال -->
+    <!-- تنسيقات مخصصة متوافقة مع الجوال وتحسين التباين ومنع CLS -->
     <style>
+        @font-face {
+            font-family: 'Cairo-Fallback';
+            src: local('Tahoma'), local('Arial');
+            size-adjust: 100%;
+            ascent-override: 98%;
+            descent-override: 26%;
+            line-gap-override: 0%;
+        }
+        html, body {
+            overflow-x: clip;
+            font-family: 'Cairo', 'Cairo-Fallback', system-ui, -apple-system, sans-serif;
+        }
         .hero-content h1 {
-            text-shadow: 0 4px 12px rgba(0, 0, 0, 0.95);
-            font-size: 1.95rem;
+            text-shadow: 0 4px 12px rgba(0, 0, 0, 0.9);
+            font-size: clamp(1.55rem, 5vw, 2.75rem);
+            line-height: 1.3;
             font-weight: 900;
-            letter-spacing: -0.5px;
+            margin-bottom: 12px;
         }
         .hero-content p {
-            text-shadow: 0 3px 8px rgba(0, 0, 0, 0.95);
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
             color: #f8fafc !important;
-            font-weight: 700;
-            font-size: 1rem;
-            margin-bottom: 25px;
+            font-weight: 600;
+            font-size: 0.98rem;
+            line-height: 1.7;
+            margin-bottom: 18px;
         }
         .main-contact-box {
-            background: rgba(7, 10, 19, 0.95);
-            border: 3px solid var(--gold-color);
+            background: rgba(7, 10, 19, 0.92);
+            border: 2px solid var(--gold-color, #d4af37);
             border-radius: 12px;
-            padding: 15px;
-            margin: 20px auto;
+            padding: 12px 16px;
+            margin: 14px auto;
             max-width: 360px;
-            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.7);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.65);
         }
         .contact-label {
             display: block;
             font-size: 0.85rem;
-            color: #cbd5e1;
-            margin-bottom: 5px;
-            font-weight: 900;
+            color: #e2e8f0;
+            margin-bottom: 4px;
+            font-weight: 700;
         }
         .glowing-phone-link {
-            color: var(--gold-color) !important;
-            font-size: 1.8rem;
+            color: var(--gold-color, #f5c542) !important;
+            font-size: 1.7rem;
             font-weight: 900;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            direction: ltr;
-            animation: textGlow 1.5s infinite alternate;
-        }
-        @keyframes textGlow {
-            0% { transform: scale(1); }
-            100% { transform: scale(1.03); }
-        }
-        .hero-actions-container {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-            align-items: center;
-            width: 100%;
-        }
-        
-        .btn-whatsapp-hero {
-            background-color: var(--whatsapp-green) !important; 
-            color: var(--white) !important;
-            border: 3px solid var(--white) !important;
-            font-weight: 900 !important;
-            font-size: 1.15rem !important;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8) !important;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9) !important;
             display: inline-flex;
             align-items: center;
             justify-content: center;
             gap: 10px;
-            padding: 16px 35px;
-            border-radius: 30px;
-            width: 100%;
-            max-width: 340px;
-            transition: var(--transition-speed);
+            direction: ltr;
             text-decoration: none;
         }
-        .btn-whatsapp-hero:hover {
-            transform: scale(1.04);
-            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.95) !important;
+        .hero-actions-container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: center;
+            width: 100%;
+            margin-top: 10px;
         }
-
+        .btn-call-hero {
+            background-color: #d4af37;
+            color: #0f172a !important;
+            font-weight: 900;
+            font-size: 1.05rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 26px;
+            border-radius: 999px;
+            width: 100%;
+            max-width: 340px;
+            text-decoration: none;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+            touch-action: manipulation;
+        }
+        .btn-whatsapp-hero {
+            background-color: #15803d !important;
+            color: #ffffff !important;
+            border: 2px solid rgba(255, 255, 255, 0.85) !important;
+            font-weight: 800 !important;
+            font-size: 1.05rem !important;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5) !important;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 26px;
+            border-radius: 999px;
+            width: 100%;
+            max-width: 340px;
+            text-decoration: none;
+            touch-action: manipulation;
+        }
+        .quick-quote-wrap {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1px solid #e2e8f0;
+            border-top: 4px solid var(--gold-color, #d4af37);
+            border-radius: 14px;
+            padding: 22px 18px;
+            box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+            max-width: 780px;
+            margin: 0 auto;
+        }
+        .quick-quote-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+        }
+        .quick-quote-wrap label {
+            display: block;
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 4px;
+        }
+        .quick-quote-wrap input,
+        .quick-quote-wrap select,
+        .quick-quote-wrap textarea {
+            width: 100%;
+            font-size: 16px !important;
+            padding: 11px 12px;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            background: #f8fafc;
+            color: #0f172a;
+            font-family: inherit;
+        }
+        .quick-quote-wrap input:focus,
+        .quick-quote-wrap select:focus,
+        .quick-quote-wrap textarea:focus {
+            outline: none;
+            border-color: #0f172a;
+            background: #ffffff;
+        }
+        .quick-quote-submit {
+            width: 100%;
+            background: #15803d;
+            color: #ffffff;
+            border: none;
+            border-radius: 10px;
+            padding: 14px 20px;
+            font-size: 1.05rem;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            touch-action: manipulation;
+        }
+        .project-img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            display: block;
+        }
+        .mobile-header-call {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: #d4af37;
+            color: #0f172a;
+            font-weight: 800;
+            font-size: 0.85rem;
+            padding: 6px 12px;
+            border-radius: 999px;
+            text-decoration: none;
+            white-space: nowrap;
+        }
         @media (min-width: 769px) {
-            .hero-content h1 { font-size: 2.8rem; }
-            .hero-content p { font-size: 1.15rem; }
+            .hero-content p { font-size: 1.12rem; }
             .hero-actions-container { flex-direction: row; justify-content: center; }
-            .main-contact-box { max-width: 450px; }
-            .btn-whatsapp-hero { width: auto; }
+            .main-contact-box { max-width: 440px; }
+            .btn-call-hero, .btn-whatsapp-hero { width: auto; }
+            .quick-quote-grid { grid-template-columns: 1fr 1fr; }
+            .quick-quote-full { grid-column: 1 / -1; }
+            .mobile-header-call { display: none; }
         }
     </style>
-
-    <!-- [ملاحظة]: تتبع تحويلات إعلانات جوجل يتم تحميله ديناميكياً وعبر النقرات من ملف script.js الموحد -->
 
     <!-- LocalBusiness Schema لدعم محركات البحث محلياً بالرياض -->
     <script type="application/ld+json">
@@ -127,6 +231,7 @@
       "name": "مؤسسة حدادة الرياض الفاخرة",
       "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80",
       "telephone": "+966536491079",
+      "priceRange": "$$",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "المنطقة الصناعية",
@@ -134,48 +239,61 @@
         "addressRegion": "منطقة الرياض",
         "addressCountry": "SA"
       },
+      "areaServed": {
+        "@type": "City",
+        "name": "الرياض"
+      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": 24.7136,
         "longitude": 46.6753
       },
-      "url": "https://riyadh-haddad.pages.dev"
+      "url": "https://riyadh-haddad.pages.dev/"
     }
     </script>
 </head>
 <body>
 
-    <!-- 1. شريط الخصم والتنبيه العلوي (رأس الصفحة) -->
+    <!-- 1. شريط الخصم والتنبيه العلوي -->
     <div class="promo-strip">
         <div class="container">
-            <span><i class="fa-solid fa-gift"></i> خصم خاص 15% للمتصلين الجدد بالرياض - اتصل بنا اليوم!</span>
+            <a href="tel:0536491079" style="color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
+                <i class="fa-solid fa-gift" aria-hidden="true"></i>
+                <span>خصم خاص 15% للمتصلين الجدد بالرياض - اتصل: <strong dir="ltr">0536491079</strong></span>
+            </a>
         </div>
     </div>
 
-    <!-- 2. الهيدر الموحد الفاخر المتوافق مع الجوال -->
+    <!-- 2. الهيدر الموحد المتوافق مع الجوال -->
     <header class="main-navigation">
         <div class="container nav-container">
             <div class="logo">
                 <a href="index.html">مقاول <span class="logo-gold">حداد الرياض</span></a>
             </div>
-            
-            <button class="mobile-toggle" id="menuToggle" aria-label="قائمة التنقل">
-                <i class="fa-solid fa-bars"></i>
-            </button>
 
-            <nav class="nav-menu" id="navMenu">
+            <div style="display: flex; align-items: center; gap: 8px;">
+                <a href="tel:0536491079" class="mobile-header-call" aria-label="اتصال سريع 0536491079">
+                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                    <span>اتصل</span>
+                </a>
+                <button type="button" class="mobile-toggle" id="menuToggle" aria-label="قائمة التنقل" aria-expanded="false">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <nav class="nav-menu" id="navMenu" aria-label="القائمة الرئيسية">
                 <ul class="nav-links">
                     <li><a href="index.html" class="nav-item active">الصفحة الرئيسية</a></li>
                     <li><a href="about.html" class="nav-item">من نحن</a></li>
-                    
+
                     <li class="dropdown">
-                        <button class="dropbtn nav-item">مظلات وسواتر <i class="fa-solid fa-chevron-down"></i></button>
+                        <button type="button" class="dropbtn nav-item">مظلات وسواتر <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
                         <div class="dropdown-content">
                             <a href="mazallat.html">مظلات السيارات والحدائق</a>
                             <a href="sawater.html">سواتر الأسوار والفلل</a>
                         </div>
                     </li>
-                    
+
                     <li><a href="pergolas.html" class="nav-item">برجولات وجلسات</a></li>
                     <li><a href="sandwich-panel.html" class="nav-item">ساندوتش بانل</a></li>
                     <li><a href="contact.html" class="nav-item">تواصل معنا</a></li>
@@ -186,24 +304,27 @@
 
     <main id="main-content">
 
-        <!-- 3. واجهة الهيرو (البانر الرئيسي الفخم الموجه للتحويل المباشر لزوار الجوال) -->
-        <section class="hero" style="background-image: linear-gradient(rgba(7, 10, 19, 0.94), rgba(7, 10, 19, 0.96)), url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80');">
+        <!-- 3. واجهة الهيرو الموجهة للتحويل الفوري لزوار الجوال -->
+        <section class="hero" style="background-image: linear-gradient(rgba(7, 10, 19, 0.90), rgba(7, 10, 19, 0.94)), url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80');">
             <div class="hero-overlay"></div>
             <div class="container hero-content">
                 <span class="badge">أعمال حدادة إنشائية معتمدة بضمان 10 سنوات</span>
                 <h1>تركيب مظلات وسواتر وبرجولات وساندوتش بانل بالرياض</h1>
-                <p>نصمم وننفذ المظلات الفاخرة، السواتر الحديثة، البرجولات والجلسات الشتوية وجلسات السطح، وهياكل الساندوتش بانل المعزولة للفلل والقصور والمشاريع بالرياض مع تقديم ضمان رسمي معتمد ضد الصدأ وعيوب التثبيت.</p>
-                
+                <p>نصمم وننفذ المظلات الفاخرة، السواتر الحديثة، البرجولات والجلسات الشتوية وجلسات السطح، وهياكل الساندوتش بانل المعزولة للفلل والقصور والمشاريع بالرياض مع ضمان رسمي معتمد ضد الصدأ وعيوب التثبيت.</p>
+
                 <div class="main-contact-box">
-                    <span class="contact-label">لطلب تسعيرة أو زيارة ميدانية فورية:</span>
+                    <span class="contact-label">لطلب تسعيرة أو معاينة ميدانية مجانية:</span>
                     <a href="tel:0536491079" class="glowing-phone-link" id="cta-hero-phone">
-                        <i class="fa-solid fa-phone"></i> 0536491079
+                        <i class="fa-solid fa-phone" aria-hidden="true"></i> 0536491079
                     </a>
                 </div>
 
                 <div class="hero-actions-container">
-                    <a href="https://wa.me/966536491079?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AD%D8%AF%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%B8%D9%84%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%B3%D9%88%D8%A7%D8%AA%D8%B1%20%D9%88%D8%A7%D9%84%D8%A8%D8%B1%D8%AC%D9%88%D9%84%D8%A7%D8%AA" target="_blank" class="btn-whatsapp-hero" id="cta-hero-whatsapp">
-                        <i class="fa-brands fa-whatsapp" style="font-size: 1.4rem;"></i> تواصل عبر الواتساب الفوري
+                    <a href="tel:0536491079" class="btn-call-hero">
+                        <i class="fa-solid fa-phone" aria-hidden="true"></i> اتصال مباشر الآن
+                    </a>
+                    <a href="https://wa.me/966536491079?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AD%D8%AF%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%B8%D9%84%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%B3%D9%88%D8%A7%D8%AA%D8%B1%20%D9%88%D8%A7%D9%84%D8%A8%D8%B1%D8%AC%D9%88%D9%84%D8%A7%D8%AA" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-hero" id="cta-hero-whatsapp">
+                        <i class="fa-brands fa-whatsapp" style="font-size: 1.35rem;" aria-hidden="true"></i> تواصل عبر الواتساب الفوري
                     </a>
                 </div>
             </div>
@@ -221,38 +342,38 @@
                     <!-- كارت المظلات -->
                     <div class="ser-card">
                         <div>
-                            <i class="fa-solid fa-tents"></i>
+                            <i class="fa-solid fa-tents" aria-hidden="true"></i>
                             <h3>مظلات سيارات وحدائق</h3>
                             <p class="desc-text">نصمم ونركب مظلات قماش PVC كوري وألماني عالي الكثافة، والمظلات الخشبية والحديدية للحدائق ومواقف السيارات بأفضل عزل حراري ومقاومة للرياح.</p>
                         </div>
-                        <a href="mazallat.html" class="card-link">استكشف المظلات <i class="fa-solid fa-arrow-left"></i></a>
+                        <a href="mazallat.html" class="card-link">استكشف المظلات <i class="fa-solid fa-arrow-left" aria-hidden="true"></i></a>
                     </div>
                     <!-- كارت السواتر -->
                     <div class="ser-card">
                         <div>
-                            <i class="fa-solid fa-border-all"></i>
+                            <i class="fa-solid fa-border-all" aria-hidden="true"></i>
                             <h3>سواتر جدارية للأسوار</h3>
                             <p class="desc-text">تركيب سواتر حديدية شرايح ومجدول، وسواتر بلاستيكية معالجة لحفظ خصوصية منزلك وتأمين الفلل بأسعار مدروسة ومناسبة لكافة أحياء الرياض.</p>
                         </div>
-                        <a href="sawater.html" class="card-link">استكشف السواتر <i class="fa-solid fa-arrow-left"></i></a>
+                        <a href="sawater.html" class="card-link">استكشف السواتر <i class="fa-solid fa-arrow-left" aria-hidden="true"></i></a>
                     </div>
                     <!-- كارت البرجولات والجلسات -->
                     <div class="ser-card">
                         <div>
-                            <i class="fa-solid fa-couch"></i>
+                            <i class="fa-solid fa-couch" aria-hidden="true"></i>
                             <h3>برجولات وجلسات شتوية وسطح</h3>
                             <p class="desc-text">تركيب برجولات حديد وخشب مودرن، جلسات خارجية للأحواش والحدائق، جلسات سطح (روف)، ومجالس شتوية زجاجية معزولة بأرقى التشطيبات.</p>
                         </div>
-                        <a href="pergolas.html" class="card-link">استكشف البرجولات والجلسات <i class="fa-solid fa-arrow-left"></i></a>
+                        <a href="pergolas.html" class="card-link">استكشف البرجولات والجلسات <i class="fa-solid fa-arrow-left" aria-hidden="true"></i></a>
                     </div>
                     <!-- كارت الساندوتش بانل -->
                     <div class="ser-card">
                         <div>
-                            <i class="fa-solid fa-warehouse"></i>
+                            <i class="fa-solid fa-warehouse" aria-hidden="true"></i>
                             <h3>ساندوتش بانل معزول</h3>
-                            <p class="desc-text">بناء وتغطية غرف السطح, الملاحق الخارجية، الهناجر، ومستودعات التبريد بألواح الساندوتش بانل المعزولة حرارياً ومائياً بالكامل لحماية مضمونة.</p>
+                            <p class="desc-text">بناء وتغطية غرف السطح، الملاحق الخارجية، الهناجر، ومستودعات التبريد بألواح الساندوتش بانل المعزولة حرارياً ومائياً بالكامل لحماية مضمونة.</p>
                         </div>
-                        <a href="sandwich-panel.html" class="card-link">استكشف الساندوتش بانل <i class="fa-solid fa-arrow-left"></i></a>
+                        <a href="sandwich-panel.html" class="card-link">استكشف الساندوتش بانل <i class="fa-solid fa-arrow-left" aria-hidden="true"></i></a>
                     </div>
                 </div>
             </div>
@@ -266,38 +387,38 @@
                     <h2>من مشاريعنا الأخيرة في أحياء الرياض</h2>
                     <div class="line"></div>
                 </div>
-                
+
                 <div class="grid grid-2">
                     <!-- مشروع 1 -->
                     <div class="ser-card" style="padding: 0; overflow: hidden;">
-                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghGWxSUBP3ZuRJZwDMvCcDn_XocIrTJY46OfTbppEwTwKycJubT6Tor9dTt9TPKT2K82VHOqOMqaAKB9IgoTZJZ_itp1uOvjz4-G0yCTIrdnZv5z645eCosj5LLmNC8byZngpxSahLcMwp9We1Sv1REVkHE4YxgsOxDB2aFrrV5uj2ZSOTROIS2NQnaFw/s640-rw/%D8%AA%D8%B1%D9%83%D9%8I%D8%A8-%D9%85%D8%B8%D9%84%D8%A7%D8%AA-%D9%85%D9%85%D9%88%D8%A2%D9%8قب-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA.jpg" alt="تركيب مظلات سيارات كابولي معلقة بالرياض" width="400" height="200" loading="lazy" style="width: 100%; height: 200px; object-fit: cover;">
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghGWxSUBP3ZuRJZwDMvCcDn_XocIrTJY46OfTbppEwTwKycJubT6Tor9dTt9TPKT2K82VHOqOMqaAKB9IgoTZJZ_itp1uOvjz4-G0yCTIrdnZv5z645eCosj5LLmNC8byZngpxSahLcMwp9We1Sv1REVkHE4YxgsOxDB2aFrrV5uj2ZSOTROIS2NQnaFw/s640-rw/%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D9%85%D8%B8%D9%84%D8%A7%D8%AA-%D9%85%D9%88%D8%A7%D9%82%D9%81-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA.jpg" alt="تركيب مظلات سيارات كابولي معلقة بالرياض" width="400" height="210" loading="lazy" decoding="async" class="project-img">
                         <div style="padding: 20px; text-align: right;">
                             <h3 style="color: var(--main-color); font-weight: 800; margin-bottom: 8px; font-size: 1.15rem;">مظلات سيارات كابولي وشراعية</h3>
-                            <p class="desc-text" style="font-size: 0.85rem; text-align: right; text-align-last: right;">تصميم وتثبيت مظلة مواقف سيارات بنظام كابولي وشراعي معلق في فناء فيلا فخمة، لحماية قصوى من أشعة الشمس المباشرة.</p>
+                            <p class="desc-text" style="font-size: 0.88rem; text-align: right;">تصميم وتثبيت مظلة مواقف سيارات بنظام كابولي وشراعي معلق في فناء فيلا فخمة، لحماية قصوى من أشعة الشمس المباشرة.</p>
                         </div>
                     </div>
                     <!-- مشروع 2 -->
                     <div class="ser-card" style="padding: 0; overflow: hidden;">
-                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmDPbs5839fl3kiQytFKJ3wvKHB02RnyI5R3ll4SVoX_raM2rvhEk3bk8zn_npqrKN0Kv82YXpHThDQkinOKUnl1mAVS8VsplCdmTfOAWC7XcX1bhlha4b0SqRStKUS0eOf9tDjZajlD8ZGvX6TO3DNaT_-7OzSsW4RWvf2agTClxRchAd9QHDYvOCj-c/s640-rw/%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D8%B3%D8%A7%D8%AA%D8%B1-%D8%AD%D9%88%D8%B4.jpeg" alt="تركيب سواتر حديد شرايح للفلل بالرياض" width="400" height="200" loading="lazy" style="width: 100%; height: 200px; object-fit: cover;">
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmDPbs5839fl3kiQytFKJ3wvKHB02RnyI5R3ll4SVoX_raM2rvhEk3bk8zn_npqrKN0Kv82YXpHThDQkinOKUnl1mAVS8VsplCdmTfOAWC7XcX1bhlha4b0SqRStKUS0eOf9tDjZajlD8ZGvX6TO3DNaT_-7OzSsW4RWvf2agTClxRchAd9QHDYvOCj-c/s640-rw/%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D8%B3%D8%A7%D8%AA%D8%B1-%D8%AD%D9%88%D8%B4.jpeg" alt="تركيب سواتر حديد شرايح للفلل بالرياض" width="400" height="210" loading="lazy" decoding="async" class="project-img">
                         <div style="padding: 20px; text-align: right;">
                             <h3 style="color: var(--main-color); font-weight: 800; margin-bottom: 8px; font-size: 1.15rem;">سواتر حديد شرايح لأسوار الفلل</h3>
-                            <p class="desc-text" style="font-size: 0.85rem; text-align: right; text-align-last: right;">تغطية ورفع سور جداري لفيلا خاصة بتركيب سواتر حديد شرايح لوفر معدنية فخمة باللون البني الفخم لحجب الرؤية كلياً.</p>
+                            <p class="desc-text" style="font-size: 0.88rem; text-align: right;">تغطية ورفع سور جداري لفيلا خاصة بتركيب سواتر حديد شرايح لوفر معدنية فخمة باللون البني الفخم لحجب الرؤية كلياً.</p>
                         </div>
                     </div>
                     <!-- مشروع 3 -->
                     <div class="ser-card" style="padding: 0; overflow: hidden;">
-                        <img src="images/pergolas-installation-1_result_result.webp" alt="تركيب برجولات وجلسات شتوية وجلسات سطح بالرياض" width="400" height="200" loading="lazy" style="width: 100%; height: 200px; object-fit: cover;">
+                        <img src="images/pergolas-installation-1_result_result.webp" alt="تركيب برجولات وجلسات شتوية وجلسات سطح بالرياض" width="400" height="210" loading="lazy" decoding="async" class="project-img">
                         <div style="padding: 20px; text-align: right;">
                             <h3 style="color: var(--main-color); font-weight: 800; margin-bottom: 8px; font-size: 1.15rem;">برجولات وجلسات شتوية وسطح</h3>
-                            <p class="desc-text" style="font-size: 0.85rem; text-align: right; text-align-last: right;">تصميم وتنفيذ برجولة مودرن وجلسة خارجية وشتوية معزولة بالكامل بإضاءة مخفية وتشطيب فاخر للفلل والأسطح بالرياض.</p>
+                            <p class="desc-text" style="font-size: 0.88rem; text-align: right;">تصميم وتنفيذ برجولة مودرن وجلسة خارجية وشتوية معزولة بالكامل بإضاءة مخفية وتشطيب فاخر للفلل والأسطح بالرياض.</p>
                         </div>
                     </div>
                     <!-- مشروع 4 -->
                     <div class="ser-card" style="padding: 0; overflow: hidden;">
-                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhj4GrTdTMUV5EYJZrMq9OhAhk1zSYbF1wEl1pdDYWjkfjctwb23TacQQTmJj2d1da5Z2ogPvz4fkdO7FhIJqQ6tevAsneplyh37rBquqeUT-ZnTijhL5ACXeZD0pjOcwAfaKl-GVWLVTkNBq1-AVi4p2VZQ5yTQAIQi0MbfVileiakkrtz8ilMbTS9s6A/s640-rw/%D8%BA%D8%B1%D9%81-%D8%B3%D8%A7%D9%86%D8%AF%D9%88%D8%AA%D8%B4-%D8%A8%D8%A7%D9%86%D9%84-%D9%85%D8%B9%D8%B2%D9%8ول.jpg" alt="بناء ملحق غرف سطح معزول ساندوتش بانل بالرياض" width="400" height="200" loading="lazy" style="width: 100%; height: 200px; object-fit: cover;">
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhj4GrTdTMUV5EYJZrMq9OhAhk1zSYbF1wEl1pdDYWjkfjctwb23TacQQTmJj2d1da5Z2ogPvz4fkdO7FhIJqQ6tevAsneplyh37rBquqeUT-ZnTijhL5ACXeZD0pjOcwAfaKl-GVWLVTkNBq1-AVi4p2VZQ5yTQAIQi0MbfVileiakkrtz8ilMbTS9s6A/s640-rw/%D8%BA%D8%B1%D9%81-%D8%B3%D8%A7%D9%86%D8%AF%D9%88%D8%AA%D8%B4-%D8%A8%D8%A7%D9%86%D9%84-%D9%85%D8%B9%D8%B2%D9%88%D9%84.jpg" alt="بناء ملحق غرف سطح معزول ساندوتش بانل بالرياض" width="400" height="210" loading="lazy" decoding="async" class="project-img">
                         <div style="padding: 20px; text-align: right;">
                             <h3 style="color: var(--main-color); font-weight: 800; margin-bottom: 8px; font-size: 1.15rem;">بناء ملحق غرف سطح معزول</h3>
-                            <p class="desc-text" style="font-size: 0.85rem; text-align: right; text-align-last: right;">أعمال تشييد وتثبيت ملحق أسطح معزول بالكامل ضد تسريبات الأمطار وحرارة الصيف باستخدام ألواح جدران وأسقف الساندوتش بانل.</p>
+                            <p class="desc-text" style="font-size: 0.88rem; text-align: right;">أعمال تشييد وتثبيت ملحق أسطح معزول بالكامل ضد تسريبات الأمطار وحرارة الصيف باستخدام ألواح جدران وأسقف الساندوتش بانل.</p>
                         </div>
                     </div>
                 </div>
@@ -307,32 +428,80 @@
         <!-- 6. قسم لماذا نحن -->
         <section class="section-padding bg-light">
             <div class="container">
-                <div class="grid grid-2" style="align-items: center; gap: 40px;">
+                <div class="grid grid-2" style="align-items: center; gap: 36px;">
                     <div class="why-us-box">
-                        <h2 style="color: var(--main-color); font-weight: 900; margin-bottom: 20px; font-size: 1.5rem;">لماذا نحن خيارك الأفضل في أعمال الحدادة بالرياض؟</h2>
-                        <p class="desc-text" style="text-align: right; text-align-last: right;">نلتزم في أعمالنا بأعلى المعايير الإنشائية المعدنية التي تضمن لك عمراً افتراضياً طويلاً وسلامة تامة للمنشأ ومقاومة مطلقة لتقلبات طقس العاصمة.</p>
-                        
+                        <h2 style="color: var(--main-color); font-weight: 900; margin-bottom: 16px; font-size: 1.5rem;">لماذا نحن خيارك الأفضل في أعمال الحدادة بالرياض؟</h2>
+                        <p class="desc-text" style="text-align: right;">نلتزم في أعمالنا بأعلى المعايير الإنشائية المعدنية التي تضمن لك عمراً افتراضياً طويلاً وسلامة تامة للمنشأ ومقاومة مطلقة لتقلبات طقس العاصمة.</p>
+
                         <ul class="features-list" style="margin-top: 20px; gap: 10px;">
-                            <li style="font-size: 0.9rem; padding: 10px;"><strong>حديد سابك الأصلي:</strong> نعتمد كلياً على حديد سابك ذو السماكات الممتازة لضمان متانة وأمان الهياكل المعدنية.</li>
-                            <li style="font-size: 0.9rem; padding: 10px;"><strong>ضمان معتمد 10 سنوات:</strong> نوفر ضماناً حقيقياً ومكتباً يحمي ممتلكاتك ضد عيوب التثبيت والتسريب والصدأ.</li>
-                            <li style="font-size: 0.9rem; padding: 10px;"><strong>سرعة ودقة التنفيذ:</strong> لدينا طواقم فنية متخصصة تضمن تسليم العمل خلال أوقات قياسية ودون أي تأخير.</li>
+                            <li style="font-size: 0.92rem; padding: 10px;"><strong>حديد سابك الأصلي:</strong> نعتمد كلياً على حديد سابك ذو السماكات الممتازة لضمان متانة وأمان الهياكل المعدنية.</li>
+                            <li style="font-size: 0.92rem; padding: 10px;"><strong>ضمان معتمد 10 سنوات:</strong> نوفر ضماناً حقيقياً ومكتوباً يحمي ممتلكاتك ضد عيوب التثبيت والتسريب والصدأ.</li>
+                            <li style="font-size: 0.92rem; padding: 10px;"><strong>سرعة ودقة التنفيذ:</strong> لدينا طواقم فنية متخصصة تضمن تسليم العمل خلال أوقات قياسية ودون أي تأخير.</li>
                         </ul>
                     </div>
-                    
-                    <div style="background-image: url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=600&q=80'); background-size: cover; background-position: center; height: 350px; border-radius: 12px; border: 2px solid var(--gold-color); box-shadow: var(--shadow);">
+
+                    <div style="background-image: url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=600&q=80'); background-size: cover; background-position: center; height: 340px; border-radius: 12px; border: 2px solid var(--gold-color); box-shadow: var(--shadow);" role="img" aria-label="أعمال حدادة إنشائية في الرياض">
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 7. قسم إعلاني قوي ومحفز للتحويل الفوري للعملاء بالجوال -->
+        <!-- 6.5 نموذج طلب تسعير ومعاينة سريع عبر الواتساب (مرتبط بإحالة النموذج F_L) -->
+        <section class="section-padding" id="quick-request">
+            <div class="container">
+                <div class="section-title text-center">
+                    <span class="section-subtitle">طلب تسعير ومعاينة مجانية</span>
+                    <h2>اطلب عرض سعر سريع عبر الواتساب</h2>
+                    <div class="line"></div>
+                </div>
+                <div class="quick-quote-wrap">
+                    <form id="contactForm">
+                        <div class="quick-quote-grid">
+                            <div>
+                                <label for="qName">الاسم الكريم</label>
+                                <input type="text" id="qName" name="name" placeholder="مثال: أبو محمد" autocomplete="name" required>
+                            </div>
+                            <div>
+                                <label for="qPhone">رقم الجوال</label>
+                                <input type="tel" id="qPhone" name="phone" dir="ltr" placeholder="05xxxxxxxx" autocomplete="tel" required>
+                            </div>
+                            <div>
+                                <label for="qService">الخدمة المطلوبة</label>
+                                <select id="qService" name="service" required>
+                                    <option value="مظلات سيارات وحدائق">مظلات سيارات وحدائق</option>
+                                    <option value="سواتر جدارية للأسوار">سواتر جدارية للأسوار</option>
+                                    <option value="برجولات وجلسات شتوية وسطح">برجولات وجلسات شتوية وسطح</option>
+                                    <option value="ساندوتش بانل معزول">ساندوتش بانل معزول</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="qArea">الحي في الرياض</label>
+                                <input type="text" id="qArea" name="area" placeholder="مثال: شمال الرياض" required>
+                            </div>
+                            <div class="quick-quote-full">
+                                <label for="qNotes">تفاصيل أو مقاسات (اختياري)</label>
+                                <textarea id="qNotes" name="notes" rows="2" placeholder="اكتب المساحة التقريبية أو أي ملاحظات..."></textarea>
+                            </div>
+                            <div class="quick-quote-full">
+                                <button type="submit" class="quick-quote-submit">
+                                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                                    <span>إرسال الطلب عبر الواتساب الآن</span>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. قسم إعلاني محفز للتحويل الفوري للعملاء بالجوال -->
         <section class="section-padding text-center" style="background-color: var(--main-color); color: var(--white);">
             <div class="container">
                 <h2 style="font-weight: 900; font-size: 1.6rem; margin-bottom: 15px;">هل ترغب في رفع مقاسات موقعك بالرياض مجاناً؟</h2>
-                <p style="color: #cbd5e1; margin-bottom: 30px; font-size: 0.95rem;">نوفر خدمة الزيارة الميدانية السريعة وأخذ القياسات وتقديم تسعيرة مجانية بدون أي التزامات على العميل.</p>
+                <p style="color: #e2e8f0; margin-bottom: 26px; font-size: 0.98rem;">نوفر خدمة الزيارة الميدانية السريعة وأخذ القياسات وتقديم تسعيرة مجانية بدون أي التزامات على العميل.</p>
                 <div class="hero-actions">
-                    <a href="tel:0536491079" class="btn btn-gold btn-lg" id="cta-bottom-phone"><i class="fa-solid fa-phone"></i> اتصل بـ 0536491079</a>
-                    <a href="https://wa.me/966536491079?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AD%D8%AF%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%D9%8A%D9%8A%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%B1%D9%81%D8%B9%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%D8%A7%D8%AA" target="_blank" class="btn btn-whatsapp btn-lg" id="cta-bottom-whatsapp"><i class="fa-brands fa-whatsapp"></i> راسلنا الآن عبر الواتساب</a>
+                    <a href="tel:0536491079" class="btn btn-gold btn-lg" id="cta-bottom-phone"><i class="fa-solid fa-phone" aria-hidden="true"></i> اتصل بـ 0536491079</a>
+                    <a href="https://wa.me/966536491079?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AD%D8%AF%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%D9%8A%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%B1%D9%81%D8%B9%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%D8%A7%D8%AA" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg" id="cta-bottom-whatsapp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> راسلنا الآن عبر الواتساب</a>
                 </div>
             </div>
         </section>
@@ -352,29 +521,30 @@
                 <div class="footer-col">
                     <h3>روابط سريعة</h3>
                     <ul class="footer-links">
-                        <li><a href="index.html"><i class="fa-solid fa-chevron-left"></i> الصفحة الرئيسية</a></li>
-                        <li><a href="about.html"><i class="fa-solid fa-chevron-left"></i> من نحن</a></li>
-                        <li><a href="mazallat.html"><i class="fa-solid fa-chevron-left"></i> مظلات السيارات والحدائق</a></li>
-                        <li><a href="sawater.html"><i class="fa-solid fa-chevron-left"></i> سواتر الأسوار والفلل</a></li>
-                        <li><a href="pergolas.html"><i class="fa-solid fa-chevron-left"></i> برجولات وجلسات شتوية</a></li>
-                        <li><a href="sandwich-panel.html"><i class="fa-solid fa-chevron-left"></i> ساندوتش بانل معزول</a></li>
-                        <li><a href="contact.html"><i class="fa-solid fa-chevron-left"></i> تواصل معنا</a></li>
+                        <li><a href="index.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> الصفحة الرئيسية</a></li>
+                        <li><a href="about.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> من نحن</a></li>
+                        <li><a href="mazallat.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> مظلات السيارات والحدائق</a></li>
+                        <li><a href="sawater.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> سواتر الأسوار والفلل</a></li>
+                        <li><a href="pergolas.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> برجولات وجلسات شتوية</a></li>
+                        <li><a href="sandwich-panel.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> ساندوتش بانل معزول</a></li>
+                        <li><a href="contact.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> تواصل معنا</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
                     <h3>روابط الدعم والسياسات</h3>
                     <ul class="footer-links">
-                        <li><a href="faq.html"><i class="fa-solid fa-chevron-left"></i> الأسئلة الشائعة</a></li>
-                        <li><a href="privacy.html"><i class="fa-solid fa-chevron-left"></i> سياسة الخصوصية</a></li>
+                        <li><a href="faq.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> الأسئلة الشائعة</a></li>
+                        <li><a href="privacy.html"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i> سياسة الخصوصية</a></li>
+                        <li><a href="tel:0536491079" dir="ltr"><i class="fa-solid fa-phone" aria-hidden="true"></i> 0536491079</a></li>
                     </ul>
                 </div>
             </div>
-            
+
             <div class="footer-bottom">
                 <p>جميع الحقوق محفوظة © 2026 مقاول حداد الرياض.</p>
-                <p>تطوير: 
-                    <a href="https://wa.me/966578539687?text=مرحباً%20الرعد%20التقني%20أود%20الاستفسار%20عن%20خدماتكم" target="_blank" rel="noopener noreferrer" class="dev-link">
-                        الرعد التقني <i class="fab fa-whatsapp"></i>
+                <p>تطوير:
+                    <a href="https://wa.me/966550955223?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener noreferrer" class="dev-link" data-no-track="true">
+                        الرعد التقني <i class="fab fa-whatsapp" aria-hidden="true"></i>
                     </a>
                 </p>
             </div>
@@ -383,14 +553,53 @@
 
     <!-- 9. الأزرار الثابتة بيمين أسفل الشاشة للاتصال والواتساب السريع -->
     <div class="fixed-widgets">
-        <a href="https://wa.me/966536491079?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AD%D8%AF%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%B8%D9%84%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%B3%D9%88%D8%A7%D8%AA%D8%B1" target="_blank" class="widget-btn widget-wa pulse" aria-label="راسلنا على واتساب" id="cta-floating-whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
-        <a href="tel:0536491079" class="widget-btn widget-phone pulse" aria-label="اتصل بنا الآن" id="cta-floating-phone"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://wa.me/966536491079?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AD%D8%AF%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%B8%D9%84%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%B3%D9%88%D8%A7%D8%AA%D8%B1" target="_blank" rel="noopener noreferrer" class="widget-btn widget-wa pulse" aria-label="راسلنا على واتساب" id="cta-floating-whatsapp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+        <a href="tel:0536491079" class="widget-btn widget-phone pulse" aria-label="اتصل بنا الآن" id="cta-floating-phone"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
     </div>
 
     <!-- 10. زر الصعود للأعلى يسار الشاشة -->
-    <div class="back-to-top" id="backToTop" title="صعود للأعلى">
-        <i class="fa-solid fa-chevron-up"></i>
-    </div>
+    <button type="button" class="back-to-top" id="backToTop" aria-label="صعود للأعلى" title="صعود للأعلى">
+        <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- ربط إرسال نموذج الواتساب السريع -->
+    <script>
+        (function () {
+            var form = document.getElementById('contactForm');
+            if (!form) return;
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                var nameEl = document.getElementById('qName');
+                var phoneEl = document.getElementById('qPhone');
+                var serviceEl = document.getElementById('qService');
+                var areaEl = document.getElementById('qArea');
+                var notesEl = document.getElementById('qNotes');
+
+                var name = nameEl ? nameEl.value.trim() : '';
+                var phone = phoneEl ? phoneEl.value.trim() : '';
+                var service = serviceEl ? serviceEl.value.trim() : '';
+                var area = areaEl ? areaEl.value.trim() : '';
+                var notes = notesEl ? notesEl.value.trim() : '';
+
+                if (!name || phone.replace(/\D/g, '').length < 9) return;
+
+                var msg = 'مرحباً حداد الرياض، طلب معاينة وتسعير:\n' +
+                    'الاسم: ' + name + '\n' +
+                    'الجوال: ' + phone + '\n' +
+                    'الخدمة: ' + service + '\n' +
+                    'الحي: ' + (area || 'الرياض') +
+                    (notes ? '\nملاحظات: ' + notes : '');
+
+                var url = 'https://wa.me/966536491079?text=' + encodeURIComponent(msg);
+                var win = window.open(url, '_blank');
+                if (win) {
+                    try { win.opener = null; } catch (err) {}
+                } else {
+                    setTimeout(function () { window.location.href = url; }, 250);
+                }
+            });
+        })();
+    </script>
 
     <!-- استدعاء ملف الحركات والتفاعل -->
     <script src="script.js"></script>
